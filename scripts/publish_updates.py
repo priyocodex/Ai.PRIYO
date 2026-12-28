@@ -26,7 +26,7 @@ def read(path):
 
 
 def apk_names(version):
-    return [f"PRIYO CODEX-v{version}{suffix}.apk" for suffix in SUFFIXES]
+    return [f"PRIYO-CODEX-v{version}{suffix}.apk" for suffix in SUFFIXES]
 
 
 def built_assets(output, version):

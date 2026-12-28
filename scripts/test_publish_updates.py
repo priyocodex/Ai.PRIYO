@@ -43,7 +43,7 @@ class PublishUpdatesTest(unittest.TestCase):
             self.assertTrue(entry["published_at"])
             v = entry["version_name"]
             self.assertEqual(set(entry["assets"]), {
-                f"PRIYO CODEX-v{v}.apk", f"PRIYO CODEX-v{v}-chroot.apk", f"PRIYO CODEX-v{v}-x86_64.apk"
+                f"PRIYO-CODEX-v{v}.apk", f"PRIYO-CODEX-v{v}-chroot.apk", f"PRIYO-CODEX-v{v}-x86_64.apk"
             })
             for asset in entry["assets"].values():
                 self.assertGreater(asset["size"], 0)
