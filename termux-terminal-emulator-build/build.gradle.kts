@@ -40,3 +40,8 @@ android {
         }
     }
 }
+
+dependencies {
+    // The upstream terminal-emulator Java sources use androidx.annotation.NonNull / Nullable.
+    implementation("androidx.annotation:annotation:1.9.1")
+}
