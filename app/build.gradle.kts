@@ -145,7 +145,7 @@ android {
 
     base {
         // antiGem, antiGem-chroot or antiGem-x86_64
-        archivesName.set("antiGem$apkSuffix")
+        archivesName.set("PRIYO-CODEX$apkSuffix")
     }
 
     compileOptions {

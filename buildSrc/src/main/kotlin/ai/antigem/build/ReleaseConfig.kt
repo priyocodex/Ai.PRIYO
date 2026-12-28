@@ -35,8 +35,8 @@ class ReleaseConfig(project: Project) {
             isAlpha -> "ai.antialp"
             else -> STABLE_APP_ID
         }
-        require(id.length == "com.termux".length && id.matches(Regex("""[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+"""))) {
-            "-PappId must be a 10-byte ASCII Android package ID for Termux relocation, got '$id'"
+        require(id.length in setOf(8, 10) && id.matches(Regex("""[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+"""))) {
+            "-PappId must be an 8- or 10-byte ASCII Android package ID (10 bytes recommended for Termux relocation), got '$id'"
         }
         return id
     }
