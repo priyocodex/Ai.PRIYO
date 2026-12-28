@@ -1,9 +1,9 @@
-# AntiGem 3.0.0-beta.8 (beta, build 179) · Settings
+# PRIYO CODEX 3.0.0-beta.8 (beta, build 179) · Settings
 English labels follow Settings search. Some controls depend on the device, provider, enabled agents or connection.
 Choose a language or pet before opening its editor. With Ubuntu chroot active, X11 Desktop is directly under Linux integrations.
 
 ## Settings
-Configure your AntiGem experience
+Configure your PRIYO CODEX experience
 
 ## Settings → About & help
 Updates and troubleshooting
@@ -21,14 +21,14 @@ App version, package details, and bridge export
 - IDE Bridge (search terms: version compatibility)
 - Device (search terms: model manufacturer phone)
 
-## Settings → About & help → Support AntiGem
-Support AntiGem and the people behind it
+## Settings → About & help → Support PRIYO CODEX
+Support PRIYO CODEX and the people behind it
 - Buy Me a Momo
 - Free ways to help
-- Keep AntiGem cooking (search terms: donate sponsor support momo money tip buymemomo)
-- Made with help from 💛 — Everyone who contributed to AntiGem (search terms: contributors credits thanks github)
+- Keep PRIYO CODEX cooking (search terms: donate sponsor support momo money tip buymemomo)
+- Made with help from 💛 — Everyone who contributed to PRIYO CODEX (search terms: contributors credits thanks github)
 - Report a bug — Help make it better (search terms: issue github problem)
-- Tell a friend — Share AntiGem (search terms: share recommend)
+- Tell a friend — Share PRIYO CODEX (search terms: share recommend)
 
 ## Settings → About & help → Troubleshoot
 Check the bridge, agents, ports and logs; share a report
@@ -38,12 +38,12 @@ Check the bridge, agents, ports and logs; share a report
 - Share — The report hides your security token, CSRF values, keys, e-mail addresses and public IP addresses. Read it before you share it. (search terms: report send diagnostics)
 
 ## Settings → About & help → Updates
-Beta updates, and how often AntiGem checks for a new version
+Beta updates, and how often PRIYO CODEX checks for a new version
 - Antigravity
 - Claude Code
 - Codex
 - DeepSeek Harness
-- Automatically check for agent updates — Checks installed agents while AntiGem is open, starting two minutes after launch. Only version information is requested. You choose what to install.
+- Automatically check for agent updates — Checks installed agents while PRIYO CODEX is open, starting two minutes after launch. Only version information is requested. You choose what to install.
 - Check agents now
 - Check every (days)
 - Agents to check
@@ -53,12 +53,12 @@ Beta updates, and how often AntiGem checks for a new version
 - Check for Updates — Checks GitHub releases for new versions and downloads the matching APK directly. (search terms: software updates manual version upgrade)
 - Time unit
 - Always get beta updates — Keep getting betas after each stable release. Turning this off keeps beta updates on until the next stable release. (search terms: permanent beta preview testing stable channel)
-- Check in the background — Notifies you when a new version is out, even when AntiGem is closed. (search terms: automatic schedule interval notify)
+- Check in the background — Notifies you when a new version is out, even when PRIYO CODEX is closed. (search terms: automatic schedule interval notify)
 - Every
 - Get beta updates — Early versions with new features before everyone else. They can have bugs. (search terms: preview testing early version)
 
 ## Settings → About & help → What's new
-Every AntiGem version and what changed
+Every PRIYO CODEX version and what changed
 
 ## Settings → Agents
 Run Antigravity, Claude Code, OpenCode, Codex or several
@@ -125,10 +125,10 @@ Choose the global policy or a separate policy for each project.
 - Project Overrides & Inheritance — Choose the global policy or a separate policy for each project. (search terms: per workspace policy repo)
 
 ## Settings → Agents → Antigravity → Connection & privacy
-AntiGem talks to the Antigravity hub over gRPC. Google's own Antigravity app already uses a WebSocket instead, and a future agy version may remove gRPC, so this connection would stop working.
+PRIYO CODEX talks to the Antigravity hub over gRPC. Google's own Antigravity app already uses a WebSocket instead, and a future agy version may remove gRPC, so this connection would stop working.
 - Browser access — Opens Antigravity's own web page, with the same chats, in a browser on this device: use the Browser chip in an Antigravity chat. (search terms: web page chip proxy)
-- WebSocket connection — AntiGem talks to the Antigravity hub over gRPC. Google's own Antigravity app already uses a WebSocket instead, and a future agy version may remove gRPC, so this connection would stop working. (search terms: grpc hub transport protocol)
-- Disable AGY telemetry uploads — Blocks Clearcut uploads from hubs AntiGem starts to save data on metered connections. Normal model requests still go to Google. (search terms: privacy metered data bandwidth clearcut proxy)
+- WebSocket connection — PRIYO CODEX talks to the Antigravity hub over gRPC. Google's own Antigravity app already uses a WebSocket instead, and a future agy version may remove gRPC, so this connection would stop working. (search terms: grpc hub transport protocol)
+- Disable AGY telemetry uploads — Blocks Clearcut uploads from hubs PRIYO CODEX starts to save data on metered connections. Normal model requests still go to Google. (search terms: privacy metered data bandwidth clearcut proxy)
 
 ## Settings → Agents → Antigravity → Google account
 Google sign-in, agy version and install, on this device or the server
@@ -175,8 +175,8 @@ Pick skills from any repository; update or remove the ones you added
 
 ## Settings → Agents → Antigravity → Voice calls
 The Voice call tile and shortcut, and the floating call window
-- Call from anywhere — The Voice call tile in Quick Settings and the "Voice call" shortcut (long-press the AntiGem icon) call Antigravity in the last chat that had a call, or a new chat the first time. When AntiGem is running the call starts without opening it; otherwise the app opens and calls once the server is up. During a call, a tap on the tile ends it. (search terms: quick settings tile shortcut home)
-- Floating call window — While a call runs and AntiGem is not on screen, the call shows over other apps: a panel on the lower half of the screen with the status (and when the agent is working), the voice's orb, live captions and the call's buttons. Minimize it (⌄ or drag it down) to a small circle you can drag anywhere; tap the circle to open the panel again. Calls from the tile or shortcut open as the panel; leaving the app during a call shows the circle. (search terms: bubble overlay pip voice)
+- Call from anywhere — The Voice call tile in Quick Settings and the "Voice call" shortcut (long-press the PRIYO CODEX icon) call Antigravity in the last chat that had a call, or a new chat the first time. When PRIYO CODEX is running the call starts without opening it; otherwise the app opens and calls once the server is up. During a call, a tap on the tile ends it. (search terms: quick settings tile shortcut home)
+- Floating call window — While a call runs and PRIYO CODEX is not on screen, the call shows over other apps: a panel on the lower half of the screen with the status (and when the agent is working), the voice's orb, live captions and the call's buttons. Minimize it (⌄ or drag it down) to a small circle you can drag anywhere; tap the circle to open the panel again. Calls from the tile or shortcut open as the panel; leaving the app during a call shows the circle. (search terms: bubble overlay pip voice)
 
 ## Settings → Agents → Claude Code
 Account, models, permissions, MCP, plugins & memory
@@ -432,7 +432,7 @@ What every chat is told about this app, and your own instructions
 - Insert variable — In Your context, add or edit an entry to insert a variable or preview the draft.
 - Preview draft — In Your context, add or edit an entry to insert a variable or preview the draft.
 - Context variables (search terms: placeholders)
-- Built-in context — By AntiGem · read-only · first message (search terms: system prompt environment)
+- Built-in context — By PRIYO CODEX · read-only · first message (search terms: system prompt environment)
 - Show exactly what is sent
 - Your context — Your own instructions for every chat (search terms: instructions prompt rules add)
 
@@ -634,10 +634,10 @@ Try its moves, pick its colors and name
 - Try action (search terms: pet speech mood tap work)
 
 ## Settings → Appearance → Pets → Outside the app
-Stays on the home screen and over other apps after you leave AntiGem. Only the pet itself takes touches.
+Stays on the home screen and over other apps after you leave PRIYO CODEX. Only the pet itself takes touches.
 - Allow (search terms: pet overlay permission)
 - Double-tap (search terms: pet outside action gesture)
-- Show over other apps — Stays on the home screen and over other apps after you leave AntiGem. Only the pet itself takes touches. (search terms: pet overlay home screen)
+- Show over other apps — Stays on the home screen and over other apps after you leave PRIYO CODEX. Only the pet itself takes touches. (search terms: pet overlay home screen)
 - When (search terms: pet overlay agent)
 
 ## Settings → Appearance → Pets → Pet Store
@@ -645,7 +645,7 @@ More pets, made by the community
 - + Add source (search terms: repository github index)
 - Open on GitHub
 - Refresh (search terms: pet store reload)
-- Make your own pet — These pets live in the AntiGem Pets repository on GitHub. See how to make one and share yours there.
+- Make your own pet — These pets live in the PRIYO CODEX Pets repository on GitHub. See how to make one and share yours there.
 - All (search terms: installed updates pet store)
 - Manage sources
 - Sources (search terms: catalog filter)
@@ -676,18 +676,18 @@ System, light, dark and Monet colors
 
 ## Settings → Battery & background
 Battery optimization, screen and CPU wake locks, Wi-Fi and child processes
-- Keep working with the screen off — Keep the CPU awake when you leave AntiGem or turn off the screen during agent replies, Teams work or Read Aloud. (search terms: CPU partial wake lock wakelock background screen off agent teams read aloud)
-- Automatic timeout — 1 min to 24 h. Default 1 h. The display timer starts with work. The CPU timer starts the first time you leave AntiGem or turn off the screen. Each stops early when work ends.
+- Keep working with the screen off — Keep the CPU awake when you leave PRIYO CODEX or turn off the screen during agent replies, Teams work or Read Aloud. (search terms: CPU partial wake lock wakelock background screen off agent teams read aloud)
+- Automatic timeout — 1 min to 24 h. Default 1 h. The display timer starts with work. The CPU timer starts the first time you leave PRIYO CODEX or turn off the screen. Each stops early when work ends.
 - Child process restrictions — If Android kills terminal or agent processes, look in Developer options for Disable child process restrictions and turn it on if available. This affects all apps. It won’t prevent background freezing. (search terms: phantom processes killed signal 9 terminal x11)
-- Keep the screen on during work — While AntiGem is visible, keep the display on for the same work. You can still lock the screen.
+- Keep the screen on during work — While PRIYO CODEX is visible, keep the display on for the same work. You can still lock the screen.
 - Manage battery optimization (search terms: ignore battery optimization exemption)
 - Hold a manual CPU wake lock
 - Manual wake lock timeout — 1 min to 24 h. Default 1 h. Applies to the switch below, Acquire wakelock in the notification and termux-wake-lock. The screen can turn off. (search terms: terminal notification termux-wake-lock wakelock)
 - Open Developer options (search terms: disable child process restrictions developer options)
 - Remove the ADB override
-- Wi-Fi performance lock — For automatic and manual locks. On Android 10 and later, low latency works only with AntiGem visible and the screen on. It can increase battery use. (search terms: wifi lock low latency network streaming)
+- Wi-Fi performance lock — For automatic and manual locks. On Android 10 and later, low latency works only with PRIYO CODEX visible and the screen on. It can increase battery use. (search terms: wifi lock low latency network streaming)
 - Check ADB tools — Checking reads the ADB version and starts its server to list devices.
-- Battery optimization — Your phone may also limit background activity. In AntiGem’s app info, check Battery or Background power. On vivo, look for Allow high background power consumption. (search terms: unrestricted doze background vivo originos hyperos coloros)
+- Battery optimization — Your phone may also limit background activity. In PRIYO CODEX’s app info, check Battery or Background power. On vivo, look for Allow high background power consumption. (search terms: unrestricted doze background vivo originos hyperos coloros)
 - Turn off the limit (search terms: adb phantom process)
 
 ## Settings → Chat & navigation
@@ -750,7 +750,7 @@ Position, opacity, idle fade and height above the input box
 
 ## Settings → Chat & navigation → Links
 Choose where links open
-- Open chat links in — Choose whether tapping a web or localhost link in chat asks, opens in AntiGem's browser, or opens externally (search terms: browser url localhost link default)
+- Open chat links in — Choose whether tapping a web or localhost link in chat asks, opens in PRIYO CODEX's browser, or opens externally (search terms: browser url localhost link default)
 
 ## Settings → Chat & navigation → Math & diagrams
 Chemistry, graphs, geometry, simulations, circuits and offline Mermaid in chats
@@ -769,7 +769,7 @@ Global context · first message of each chat
 - Tell agents about these blocks — Global context · first message of each chat (search terms: prompt instructions ai)
 
 ## Settings → Chat & navigation → Math & diagrams → Offline bundle
-SmilesDrawer, function-plot, JSXGraph, Matter.js, TikZJax (TeX with circuitikz, pgfplots, chemfig) and Mermaid, at fixed versions, from AntiGem's GitHub release. Checked against a fixed checksum, then kept in the app's private storage.
+SmilesDrawer, function-plot, JSXGraph, Matter.js, TikZJax (TeX with circuitikz, pgfplots, chemfig) and Mermaid, at fixed versions, from PRIYO CODEX's GitHub release. Checked against a fixed checksum, then kept in the app's private storage.
 - Cancel
 - Remove
 - Clear TikZ cache
@@ -786,7 +786,7 @@ Automatic or manual delivery of follow-up messages
 - Send automatically — Send one message after each reply while this chat is open. Turn off to send items manually. (search terms: manual queue delivery)
 - When sending while Codex replies (search terms: codex queue steer current turn follow up)
 - Delay before sending (search terms: queue seconds automatic)
-- Enable message queue — Keep follow-ups in AntiGem while the agent works. Turn off to use each agent’s usual behavior. (search terms: pending follow ups queue prompts)
+- Enable message queue — Keep follow-ups in PRIYO CODEX while the agent works. Turn off to use each agent’s usual behavior. (search terms: pending follow ups queue prompts)
 - Pause after an error — Review a failed reply before the next message goes out. (search terms: queue failure)
 - Pause when I stop a reply — Keep the remaining messages on hold until you resume. (search terms: queue cancel)
 - Keep queued messages after restart — Save on this device. Restored queues start paused for review. (search terms: queue save restore)
@@ -878,10 +878,10 @@ Agent runtime, PCs and GitHub
 - Running on
 
 ## Settings → Connections → Connect to PC
-Use the agents on your PC (AntiGem in VS Code) from this phone
+Use the agents on your PC (PRIYO CODEX in VS Code) from this phone
 - Retry
 - Add a PC (search terms: pair new computer code)
-- Connect to PC — Use the agents running on your PC (AntiGem in VS Code) from this phone: the same chats on both. (search terms: vscode computer desktop remote ssh)
+- Connect to PC — Use the agents running on your PC (PRIYO CODEX in VS Code) from this phone: the same chats on both. (search terms: vscode computer desktop remote ssh)
 - Open terminal on PC
 
 ## Settings → Connections → GitHub
@@ -946,10 +946,10 @@ Find, clone and open repositories
 - Search repositories
 
 ## Settings → Connections → Where agents run
-This phone (AntiGem or Ubuntu chroot) or your server, and how the app reaches it
+This phone (PRIYO CODEX or Ubuntu chroot) or your server, and how the app reaches it
 - Ubuntu chroot (search terms: root linux apt runtime)
 - Get the chroot build
-- Install AntiGem's environment (search terms: termux linux setup)
+- Install PRIYO CODEX's environment (search terms: termux linux setup)
 - Restore a backup…
 - Add or find Ubuntu
 - Agents run on (search terms: runtime local chroot ssh tunnel mode)
@@ -980,7 +980,7 @@ Bridge, hub and agent binaries
 - Codex binary on the server
 - OpenCode binary on the server
 - Advanced (server paths and ports) (search terms: binary install folder listen)
-- Agent paths in AntiGem — For advanced use only: leave them empty and the defaults (shown in grey) are used (search terms: binary location claude codex)
+- Agent paths in PRIYO CODEX — For advanced use only: leave them empty and the defaults (shown in grey) are used (search terms: binary location claude codex)
 - Agent paths in the Ubuntu chroot — For advanced use only: leave them empty and the defaults (shown in grey) are used (search terms: binary location claude codex)
 - AGY Hub (agy)
 - AGY Hub Binary Path
@@ -1005,7 +1005,7 @@ App token, proxy header and phone tools key
 - Header value (secret)
 - 12-Character Secret Token
 - New key
-- Phone tools key — Protects this phone's tools: agents send it (X-Device-Id) when they use the AntiGem MCP servers (browser, terminal, Android, Jarvis and the others), and so do rish, android-su and browser plugins. Requests without it are refused. Make a new one if you think it leaked. (search terms: mcp device id rotate new)
+- Phone tools key — Protects this phone's tools: agents send it (X-Device-Id) when they use the PRIYO CODEX MCP servers (browser, terminal, Android, Jarvis and the others), and so do rish, android-su and browser plugins. Requests without it are refused. Make a new one if you think it leaked. (search terms: mcp device id rotate new)
 - Proxy access header (second layer) — Optional. The app adds this header to every request to the bridge and the hub. Make nginx / Apache / Caddy refuse requests without exactly this value, so strangers never reach the bridge or agy. Leave the value empty if your proxy does not check it. (search terms: nginx reverse secret caddy)
 - Randomize
 - Security Token (Header Obfuscation) (search terms: secret auth password randomize)
@@ -1051,7 +1051,7 @@ Processes, repair and removal
 - Delete this Ubuntu… (search terms: remove uninstall chroot)
 - Forget (keep files)
 - Processes (search terms: kill pid running)
-- Repair — Sets up the network groups, the user (AntiGem's uid), DNS and the bridge again (search terms: fix network groups bridge)
+- Repair — Sets up the network groups, the user (PRIYO CODEX's uid), DNS and the bridge again (search terms: fix network groups bridge)
 - Check access and refresh
 
 ## Settings → Connections → Where agents run → Ubuntu chroot → Network & isolation
@@ -1081,7 +1081,7 @@ Terminal, bridge and exit behavior
 - Terminal
 - Restart bridge (search terms: server reload)
 - Root shell (search terms: sudo terminal admin)
-- When AntiGem exits — Exit from the menu or the notification (the Exit dialog can override it once). Swiping the app away keeps everything running. (search terms: close quit stop chroot)
+- When PRIYO CODEX exits — Exit from the menu or the notification (the Exit dialog can override it once). Swiping the app away keeps everything running. (search terms: close quit stop chroot)
 - Check access and refresh
 
 ## Settings → Connections → Where agents run → Ubuntu chroot → Storage & mounts
@@ -1109,7 +1109,7 @@ Archive, restore or export an Ubuntu installation
 ## Settings → Data & recovery
 Files, backups and protection
 - Storage manager (search terms: cache footprint disk space)
-- Storage Analyzer — AntiGem, phone storage and SD cards (search terms: disk space large files videos sd card cleanup recycle bin termux)
+- Storage Analyzer — PRIYO CODEX, phone storage and SD cards (search terms: disk space large files videos sd card cleanup recycle bin termux)
 
 ## Settings → Data & recovery → Backups
 Back up the Linux environment, agent chats and projects
@@ -1123,12 +1123,12 @@ Back up the Linux environment, agent chats and projects
 - Stop server
 
 ## Settings → Data & recovery → File picker
-AntiGem's and Ubuntu's home folders in Android's file picker and Files app
-- AntiGem home — The home folder of AntiGem's own environment: projects, configs and everything the agents keep there. (search terms: folder files open)
+PRIYO CODEX's and Ubuntu's home folders in Android's file picker and Files app
+- PRIYO CODEX home — The home folder of PRIYO CODEX's own environment: projects, configs and everything the agents keep there. (search terms: folder files open)
 - Open in Files
-- Show AntiGem in the file picker (search terms: documents provider other apps saf)
+- Show PRIYO CODEX in the file picker (search terms: documents provider other apps saf)
 - Show hidden folders — ~/.ssh, ~/.claude, ~/.bashrc and other dot files. They hold keys and logins, and an app you give a folder could change your shell's start files: leave this off unless you need them. (search terms: dotfiles dot files)
-- Show Ubuntu's home — As "AntiGem Ubuntu" in the picker (search terms: chroot folder)
+- Show Ubuntu's home — As "PRIYO CODEX Ubuntu" in the picker (search terms: chroot folder)
 - Open Ubuntu in Files
 
 ## Settings → Data & recovery → Project checkpoints
@@ -1158,11 +1158,11 @@ Factory reset and local data removal
 ## Settings → Developer options
 Diagnostics, the app log and testing tools
 - Use developer options — Off hides this page and its row, and pauses everything on it. Turn it on again and it is all as it was. (search terms: developer mode debug hide)
-- CPU & processes — A small pill over the app with the CPU AntiGem uses: the app itself plus its bridge, agents and tools. Tap it for every process with its CPU, memory and command. Off again after a restart. (search terms: cpu process manager memory ram performance task overlay)
+- CPU & processes — A small pill over the app with the CPU PRIYO CODEX uses: the app itself plus its bridge, agents and tools. Tap it for every process with its CPU, memory and command. Off again after a restart. (search terms: cpu process manager memory ram performance task overlay)
 - Pseudo-language — Shows every text accented, in brackets and longer. A text still in plain English can't be translated yet; a cut-off bracket is a layout too tight for longer languages. Off again after a restart. (search terms: translation language untranslated layout i18n)
 - Replay first-run setup — Opens the first-run setup again, filled in with your current choices. (search terms: onboarding welcome first launch)
 - Show one-time notices again — The menu tip, the security review and the Terminal icon question show again, one at a time. (search terms: tips dialogs once reset)
-- Restart app — Closes AntiGem and opens it again. (search terms: reload relaunch kill)
+- Restart app — Closes PRIYO CODEX and opens it again. (search terms: reload relaunch kill)
 - App actions
 - Display
 
@@ -1200,7 +1200,7 @@ ADB, automation and REA
 
 ## Settings → Device tools → Android Automation
 Let AI agents see and control this phone
-- Accessibility service — Reads the screen, taps, swipes, types and takes screenshots. In Accessibility settings, open "AntiGem Android Automation" (it may be under Installed apps or Downloaded apps) and turn it on. (search terms: permission tap control)
+- Accessibility service — Reads the screen, taps, swipes, types and takes screenshots. In Accessibility settings, open "PRIYO CODEX Android Automation" (it may be under Installed apps or Downloaded apps) and turn it on. (search terms: permission tap control)
 - Open Accessibility
 - Screenshots (search terms: screen capture image)
 - Shell access (optional) — Adds key presses, app management and shell commands through the method selected in Device access. (search terms: adb shizuku root)
@@ -1217,7 +1217,7 @@ Build Kotlin / Compose, Flutter and React Native apps on this phone
 - Check for update
 - Install (search terms: sdk kotlin flutter react native compose)
 - All parts (install, repair or update one)
-- Android Development skill for agents — A skills-only plugin from the AntiGem plugins repository. It teaches agents to check the setup, install what is missing (asking you first), create projects with adev-new, build with adev, install the APK and fix the usual errors of building on a phone. (search terms: plugin skill install)
+- Android Development skill for agents — A skills-only plugin from the PRIYO CODEX plugins repository. It teaches agents to check the setup, install what is missing (asking you first), create projects with adev-new, build with adev, install the APK and fix the usual errors of building on a phone. (search terms: plugin skill install)
 - Build a test app (search terms: hello world test apk)
 - Check the tools — Prints the version of every tool in Ubuntu: Java, the SDK platforms, aapt2, adb, Node.js, Flutter, CMake. (search terms: doctor health versions)
 - Download again
@@ -1225,7 +1225,7 @@ Build Kotlin / Compose, Flutter and React Native apps on this phone
 - Get setup files
 - Install on this phone — Install opens the Android package installer. Agents can use ADB to install and launch apps and read logcat. (search terms: adb apk device)
 - Set up in the terminal — Prefer the terminal? These are the same steps as commands. (search terms: manual commands shell)
-- Setup files — The setup script (android-setup.sh) and the adev commands are not part of the app. They are downloaded from the AntiGem plugins repository when you need them. (search terms: download scripts update source)
+- Setup files — The setup script (android-setup.sh) and the adev commands are not part of the app. They are downloaded from the PRIYO CODEX plugins repository when you need them. (search terms: download scripts update source)
 - Use it (search terms: agents terminal guide)
 - What will you build?
 - Check Ubuntu environment (search terms: ubuntu root status)
@@ -1238,37 +1238,37 @@ Build Kotlin / Compose, Flutter and React Native apps on this phone
 ADB Connect, Shizuku and root shell access to this phone
 - Connect (search terms: adb ip port host)
 - Disconnect
-- Allow AntiGem (search terms: shizuku permission grant)
-- Allow AntiGem root (search terms: su magisk superuser)
+- Allow PRIYO CODEX (search terms: shizuku permission grant)
+- Allow PRIYO CODEX root (search terms: su magisk superuser)
 - Devices
-- How should AntiGem reach this phone? (search terms: adb connect shizuku root mode access)
+- How should PRIYO CODEX reach this phone? (search terms: adb connect shizuku root mode access)
 - Install ADB (search terms: platform tools terminal)
 - Install Shizuku (search terms: shizuku app)
 - Pair manually instead
 - Pair this device (search terms: pairing code adb)
-- Reconnect automatically — When Wireless debugging turns on again, for example after Wi-Fi reconnects, AntiGem finds the new port and connects while it's running. (search terms: auto connect adb)
+- Reconnect automatically — When Wireless debugging turns on again, for example after Wi-Fi reconnects, PRIYO CODEX finds the new port and connects while it's running. (search terms: auto connect adb)
 - Start Shizuku (search terms: shizuku service)
-- Turn it off again when unused — When AntiGem turned Wireless debugging on, it turns it off again after this long without agents using adb, so the phone doesn't stay open to adb on Wi-Fi. Off: it stays on. If you turned it on yourself, it's always left alone. (search terms: idle wireless debugging timeout)
+- Turn it off again when unused — When PRIYO CODEX turned Wireless debugging on, it turns it off again after this long without agents using adb, so the phone doesn't stay open to adb on Wi-Fi. Off: it stays on. If you turned it on yourself, it's always left alone. (search terms: idle wireless debugging timeout)
 - Turn on Wireless debugging (search terms: developer options adb)
-- Turn Wireless debugging on by itself — After a reboot or when Wi-Fi comes back, AntiGem switches Wireless debugging on again (while it runs), so adb reconnects without opening Settings. Turning this on grants AntiGem a system permission (WRITE_SECURE_SETTINGS) once, through adb, Shizuku or root. On a Wi-Fi network you haven't allowed before, Android asks you first. (search terms: auto wireless debugging reboot)
+- Turn Wireless debugging on by itself — After a reboot or when Wi-Fi comes back, PRIYO CODEX switches Wireless debugging on again (while it runs), so adb reconnects without opening Settings. Turning this on grants PRIYO CODEX a system permission (WRITE_SECURE_SETTINGS) once, through adb, Shizuku or root. On a Wi-Fi network you haven't allowed before, Android asks you first. (search terms: auto wireless debugging reboot)
 - Check ADB tools
 - Wireless setup and pairing
 
 ## Settings → Device tools → Network Interceptor
 See, debug and check the network traffic of your apps
 - Install again by itself after a reboot — When a capture starts and the certificate is gone, install it with root first (your root app may ask). (search terms: certificate automatic)
-- For browsers (Chrome, Brave, Edge…) — Browsers based on Chrome keep their own list and ignore certificates added to the system: they only trust Android's user certificates. This puts AntiGem's certificate there too, with root (no Settings steps). It stays after reboots until you remove it. (search terms: chrome chromium certificate)
+- For browsers (Chrome, Brave, Edge…) — Browsers based on Chrome keep their own list and ignore certificates added to the system: they only trust Android's user certificates. This puts PRIYO CODEX's certificate there too, with root (no Settings steps). It stays after reboots until you remove it. (search terms: chrome chromium certificate)
 - Your own app (developers) — Let your debug build trust user certificates, then install it by hand as above. Release builds keep ignoring them. (search terms: network security config debug)
 - The certificate file — For other tools or a computer: the certificate in PEM form (.crt). Never the private key. (search terms: share export pem certificate)
 - Keep it after reboots (root module) — Installs a small Magisk / KernelSU / APatch module that does the same install about 10 s after every boot, and installs it for this boot right away (no reboot needed). Remove it here or in your root manager; it is gone after the next reboot. (search terms: magisk boot certificate)
-- With root (automatic) — Adds the certificate to Android's system list for this boot only: • copies the phone's own system certificates and AntiGem's into a temporary folder in memory • mounts that folder over /system/etc/security/cacerts • on Android 14 and newer, also links it into every running app Nothing on the system partition changes, and a reboot undoes it. (search terms: system store certificate install)
+- With root (automatic) — Adds the certificate to Android's system list for this boot only: • copies the phone's own system certificates and PRIYO CODEX's into a temporary folder in memory • mounts that folder over /system/etc/security/cacerts • on Android 14 and newer, also links it into every running app Nothing on the system partition changes, and a reboot undoes it. (search terms: system store certificate install)
 - By hand, as a user certificate — Android keeps it as a user certificate until you remove it. Android 11 and newer don't let apps install a certificate themselves, so you do it in the phone's Settings. (search terms: user store certificate manual)
 - Network Interceptor — See and debug the network traffic of the apps you pick, yourself or with an AI agent. (search terms: engine enable)
 - Agents may start a capture — Off: only you start captures here. Agents can still read what you captured. (search terms: ai mcp capture)
 - Apps to capture — Pick the apps to capture, then start. Only their traffic goes through the interceptor. (search terms: select apps vpn traffic)
-- Certificate — To read HTTPS, an app must trust AntiGem's own certificate (a CA). Every install makes its own on this phone; its private key is kept encrypted and never leaves the phone. Without it you still see hosts, sizes and timing, but the contents of HTTPS show as "not decrypted". (search terms: ca https ssl trust)
+- Certificate — To read HTTPS, an app must trust PRIYO CODEX's own certificate (a CA). Every install makes its own on this phone; its private key is kept encrypted and never leaves the phone. Without it you still see hosts, sizes and timing, but the contents of HTTPS show as "not decrypted". (search terms: ca https ssl trust)
 - Your dev servers with self-signed certificates — Host names or IPs, separated by commas. The engine accepts these servers' certificates without checking them: only for your own test servers. (search terms: trust certificate local)
-- Proxy port — Terminal tools (curl, scripts) run as AntiGem, so the VPN does not capture them. Point them at this proxy instead: (search terms: http proxy terminal curl)
+- Proxy port — Terminal tools (curl, scripts) run as PRIYO CODEX, so the VPN does not capture them. Point them at this proxy instead: (search terms: http proxy terminal curl)
 - Show secrets to AI — Off: agents see tokens, cookies and passwords as [hidden #abcd]. On: agents see them, and they are sent to the AI company. (search terms: tokens passwords headers ai)
 - Show system apps
 - Start capture
@@ -1293,15 +1293,15 @@ Let agents analyze APKs, Flutter, React Native and native code
 - Download again
 - Get setup files
 - Phone access (optional) — REA's phone tools (installed apps, pulling APKs, logcat, screenshots, starting apps) use adb. Install adb above, then connect the terminal's adb to this phone once over Wireless debugging. Without it, agents can still read installed apps' APKs: pm path <package> gives the path. (search terms: adb device)
-- REA skill for agents (optional) — A skills-only plugin from the AntiGem plugins repository. It teaches agents how to use REA well (installed apps, split APKs, Flutter, React Native, native code), to check that REA works and tell you what to fix, and how to install REA from the terminal if you prefer that to this page. (search terms: plugin skill install)
+- REA skill for agents (optional) — A skills-only plugin from the PRIYO CODEX plugins repository. It teaches agents how to use REA well (installed apps, split APKs, Flutter, React Native, native code), to check that REA works and tell you what to fix, and how to install REA from the terminal if you prefer that to this page. (search terms: plugin skill install)
 - Refresh tool list
 - Remove REA (search terms: uninstall delete container)
 - Run health check
 - Set up in the terminal — Prefer the terminal, or setting up Claude Code, OpenCode or Codex? These are the same steps as commands. (search terms: manual commands shell)
-- Setup files — REA's setup scripts (rea-setup.sh, the rea-mcp launcher and the default tool groups) are not part of the app. They are downloaded from the AntiGem plugins repository when you need them. (search terms: download scripts update source)
+- Setup files — REA's setup scripts (rea-setup.sh, the rea-mcp launcher and the default tool groups) are not part of the app. They are downloaded from the PRIYO CODEX plugins repository when you need them. (search terms: download scripts update source)
 - Tool groups — REA has over 200 tools. Tool groups decide which tools each REA server lets the agent use; on a server that shows its tools directly, every tool also costs context on each request. Start with the built-in groups and change them any time: add or remove tools, or create your own. (search terms: tools filter)
 - Website analysis — Adds the Websites tool group and tells agents to analyze sites with REA first, screenshots included, and to use the browser MCP only for what REA cannot do. (search terms: web tools browser)
-- Websites (optional) — Let agents analyze websites open in AntiGem's browser with REA: page structure, scripts and the APIs they call, libraries and frameworks, network and console errors, accessibility, storage and screenshots. REA only observes; agents open pages and click with the browser MCP. (search terms: browser web devtools)
+- Websites (optional) — Let agents analyze websites open in PRIYO CODEX's browser with REA: page structure, scripts and the APIs they call, libraries and frameworks, network and console errors, accessibility, storage and screenshots. REA only observes; agents open pages and click with the browser MCP. (search terms: browser web devtools)
 - Browser connection (search terms: browser port devtools)
 - Check Ubuntu environment (search terms: ubuntu root status)
 - Parts and dependencies
@@ -1326,7 +1326,7 @@ MCP servers, skills and plugins for each enabled agent
 Install and manage plugins: MCP tools and skills
 - Installed
 - Refresh
-- Add ZIP — Install custom AntiGem plugins from ZIP files or from a repository. A plugin can have MCP tools, skills (skills/*.md), or both. Changes apply to the running browser immediately. (search terms: plugin file add)
+- Add ZIP — Install custom PRIYO CODEX plugins from ZIP files or from a repository. A plugin can have MCP tools, skills (skills/*.md), or both. Changes apply to the running browser immediately. (search terms: plugin file add)
 
 ## Settings → Extensions → App plugins → Repositories
 Only add repositories you trust: plugins run code on your device.
@@ -1357,7 +1357,7 @@ Widgets, shortcuts to chats and pages, scripts, and the app icon's menu
 ## Settings → Home screen → App icon menu
 Recent chats and pinned scripts
 - App icon menu (search terms: long press launcher shortcuts)
-- Newest chats — Long-press the AntiGem icon: your 3 newest chats, next to Voice call. Drag one out to keep it on the home screen. (search terms: recent app icon menu)
+- Newest chats — Long-press the PRIYO CODEX icon: your 3 newest chats, next to Voice call. Drag one out to keep it on the home screen. (search terms: recent app icon menu)
 
 ## Settings → Home screen → Chat shortcuts
 Pin a chat or an action to the launcher
@@ -1371,7 +1371,7 @@ Add scripts to widgets and the home screen
 
 ## Settings → Home screen → Shortcut security
 Replace the key used by widgets and shortcuts
-- Link key — Shortcuts and widgets carry a key only AntiGem knows, so other apps can't run your scripts or start Jarvis or a call through them. If you think a shortcut leaked, make a new key: AntiGem's shortcuts and widgets get it at once. (search terms: security new reset leaked)
+- Link key — Shortcuts and widgets carry a key only PRIYO CODEX knows, so other apps can't run your scripts or start Jarvis or a call through them. If you think a shortcut leaked, make a new key: PRIYO CODEX's shortcuts and widgets get it at once. (search terms: security new reset leaked)
 - New key
 
 ## Settings → Home screen → Terminal icon
@@ -1387,8 +1387,8 @@ Colors, background and chat names
 - Widget look (search terms: colors background opacity glass)
 
 ## Settings → Home screen → Widgets
-Live AntiGem on your home screen: chats update while the agents work, even with the app in the background.
-- Widgets — Live AntiGem on your home screen: chats update while the agents work, even with the app in the background. (search terms: launcher add pin live)
+Live PRIYO CODEX on your home screen: chats update while the agents work, even with the app in the background.
+- Widgets — Live PRIYO CODEX on your home screen: chats update while the agents work, even with the app in the background. (search terms: launcher add pin live)
 
 ## Settings → Jarvis
 Hands-free voice control of the whole app
@@ -1489,7 +1489,7 @@ Screen on, the orb and what Jarvis shows
 
 ## Settings → Jarvis → Screen & appearance → Outside the app
 - Allow (search terms: overlay permission)
-- Float over other apps — Outside AntiGem the orb floats over any app: tap it to talk, long-press it for the Jarvis panel. While Jarvis listens or speaks, its card shows at the bottom of the screen. Drag the orb onto the ✕ at the bottom to hide it until you talk to Jarvis in AntiGem again. Hidden during Antigravity voice calls. (search terms: overlay draw orb bubble)
+- Float over other apps — Outside PRIYO CODEX the orb floats over any app: tap it to talk, long-press it for the Jarvis panel. While Jarvis listens or speaks, its card shows at the bottom of the screen. Drag the orb onto the ✕ at the bottom to hide it until you talk to Jarvis in PRIYO CODEX again. Hidden during Antigravity voice calls. (search terms: overlay draw orb bubble)
 
 ## Settings → Jarvis → Setup for this agent
 The Jarvis MCP server, permissions and the microphone
@@ -1580,21 +1580,21 @@ Every text of the app with its translation
 Alerts, sounds and vibration
 - Vibrate when a chat finishes — One light buzz when a chat stops running (its dot in the chat list goes away). (search terms: buzz haptic done)
 - Vibrate when a chat needs you — Two short buzzes when a chat asks you a question or waits for your approval (search terms: buzz haptic question approval)
-- Banner while AntiGem is open — When another chat needs you or finishes, a small banner at the top instead of a notification. (search terms: in-app popup top notification)
-- Chat notifications — Notifications and the in-app banner when a chat needs you or finishes. Off: AntiGem shows none of them. (search terms: alerts push notify)
+- Banner while PRIYO CODEX is open — When another chat needs you or finishes, a small banner at the top instead of a notification. (search terms: in-app popup top notification)
+- Chat notifications — Notifications and the in-app banner when a chat needs you or finishes. Off: PRIYO CODEX shows none of them. (search terms: alerts push notify)
 - Notify when a chat finishes — With the start of its answer and a Reply field. Also when it stops with an error. (search terms: done complete alert reply)
 - Notify when a chat needs you — Approvals and questions from any chat, with Approve and Deny in the notification. Approving from the lock screen asks you to unlock first. (search terms: approval question alert)
 - Notification sound — Play a short chime for chat banners and phone notifications. Vibration has separate controls. (search terms: chime tone ping audio mute silent completion question permission approval)
-- Android notifications are off for AntiGem.
+- Android notifications are off for PRIYO CODEX.
 - Android sound and pop-up — Android's settings for these notifications (search terms: ringtone notification channel android)
 
 ## Settings → Privacy & analytics
-Optional AntiGem usage statistics for this installation
+Optional PRIYO CODEX usage statistics for this installation
 - Public statistics (search terms: audience reports)
 - What we collect (search terms: id country IP version retention sponsor)
 - Delete my analytics data (search terms: forget erase remove record history retry)
 - Last successful check-in (UTC)
-- Share usage statistics — Optional AntiGem usage statistics for this installation (search terms: analytics telemetry opt in out consent tracking privacy stop statistics)
+- Share usage statistics — Optional PRIYO CODEX usage statistics for this installation (search terms: analytics telemetry opt in out consent tracking privacy stop statistics)
 - Privacy and source code (search terms: GitHub protocol)
 
 ## Settings → Teams
@@ -1647,7 +1647,7 @@ AI members and teams: notifications, quiet hours, budget, growth, fresh chats
 
 ## Settings → Teams → Notifications
 - From (HH:mm)
-- Morning summary — One quiet notification at this time with what happened since the last one, only if something did (while AntiGem is running). (search terms: daily digest)
+- Morning summary — One quiet notification at this time with what happened since the last one, only if something did (while PRIYO CODEX is running). (search terms: daily digest)
 - My own quiet hours (search terms: schedule night silent)
 - Notifications — Smart: replies and results you asked for, and anything that waits on you. Members talking among themselves never notify. (search terms: alerts notify)
 - Quiet while Do Not Disturb is on (search terms: dnd silent)
@@ -1714,8 +1714,8 @@ Termux:API and the X11 desktop
 
 ## Settings → Terminal → Linux integrations → Termux Support → Termux:API
 How termux-api commands are handled
-- Built-in — AntiGem handles clipboard, toast, torch, vibration, text to speech, battery, volume and notifications. Other commands (location, camera, sensors, SMS, …) say they need AntiGem's Termux:API app. (search terms: handler commands clipboard torch)
-- AntiGem's Termux:API app (search terms: companion handler external)
+- Built-in — PRIYO CODEX handles clipboard, toast, torch, vibration, text to speech, battery, volume and notifications. Other commands (location, camera, sensors, SMS, …) say they need PRIYO CODEX's Termux:API app. (search terms: handler commands clipboard torch)
+- PRIYO CODEX's Termux:API app (search terms: companion handler external)
 - Get the app
 - Install termux-api
 - termux-api package (search terms: commands terminal pkg)
@@ -1748,7 +1748,7 @@ Scrollback, memory and the floating session pill
 - Scrollback Buffer (search terms: history lines rows unlimited memory)
 
 ## Settings → Terminal → Startup commands
-Open a terminal tab for each command when AntiGem starts.
+Open a terminal tab for each command when PRIYO CODEX starts.
 - Command — Enter one line as you would type it in Terminal. Use environment variables for secrets.
 - Open terminal
 - Add command (search terms: autostart launch shell script omniroute ssh termux chroot)
@@ -1756,7 +1756,7 @@ Open a terminal tab for each command when AntiGem starts.
 - Run on startup
 - Managing commands — Open Terminal to view output or stop a command with Ctrl+C. Switching a command off only affects future starts.
 - Tab name (optional)
-- On a fresh start — Each command’s delay starts when you open AntiGem. Enabled commands run in separate Terminal tabs. Returning to the app won’t run them again.
+- On a fresh start — Each command’s delay starts when you open PRIYO CODEX. Enabled commands run in separate Terminal tabs. Returning to the app won’t run them again.
 
 ## Settings → Terminal → Terminal connection
 Use Terminal via SSH

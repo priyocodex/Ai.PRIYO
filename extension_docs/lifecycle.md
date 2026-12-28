@@ -29,7 +29,7 @@ The bundled Flow package comes from `extensions/google-flow/`. Installed ZIPs go
 1. `~/extensions` (every install goes here)
 2. bundled private `files/browser-extensions` (the app's built-in plugins, refreshed from the APK)
 
-Shared storage (`/sdcard/antiGem/extensions`) is not a plugin folder: any app with storage access could write there.
+Shared storage (`/sdcard/PRIYO CODEX/extensions`) is not a plugin folder: any app with storage access could write there.
 
 Plugins in `~/extensions` run only after the user approved their files: installs through the app are approved, a folder that appears there by other means (or a plugin whose files changed) is listed as not approved and stays off until the user turns it on and confirms. The approvals (plugin ID + a hash of its files) are kept outside the plugin folders.
 

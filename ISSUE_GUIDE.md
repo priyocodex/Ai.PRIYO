@@ -1,12 +1,12 @@
 # Before you open an issue
 
-Issues are how we find and fix real problems in AntiGem. A small team reads every one, so we can only work on issues that give us what we need. **Please read this page before you open an issue.** Every issue form asks you to confirm that you did.
+Issues are how we find and fix real problems in PRIYO CODEX. A small team reads every one, so we can only work on issues that give us what we need. **Please read this page before you open an issue.** Every issue form asks you to confirm that you did.
 
-**Every issue needs an exact AntiGem app version.** The bot closes reports without one immediately. Enter the version from **Settings → About & Info**, your crash report or the release you tried to install. For example, write `2.0.9 (169)` in the **App version** field. “Latest”, a phone’s Android version or an agent version won’t work. If the bot closes your report, edit the description to add your version and it will reopen once the requirements are met.
+**Every issue needs an exact PRIYO CODEX app version.** The bot closes reports without one immediately. Enter the version from **Settings → About & Info**, your crash report or the release you tried to install. For example, write `2.0.9 (169)` in the **App version** field. “Latest”, a phone’s Android version or an agent version won’t work. If the bot closes your report, edit the description to add your version and it will reopen once the requirements are met.
 
 ## Feature requests are paused
 
-**For the next few months, we won’t accept requests for new features or integrations.** Too many bugs still affect the features people use every day. We’re focusing on making AntiGem more stable and finishing multiplatform support so it can run on PCs and servers too.
+**For the next few months, we won’t accept requests for new features or integrations.** Too many bugs still affect the features people use every day. We’re focusing on making PRIYO CODEX more stable and finishing multiplatform support so it can run on PCs and servers too.
 
 ### What you can still report
 
@@ -15,19 +15,19 @@ Issues are how we find and fix real problems in AntiGem. A small team reads ever
 
 **For improvements only**, you must have personally used the requested behavior in an app or tool for **more than three months**. Name the tool, say how long you’ve used it and give a real example. Requests that don’t meet this rule will be closed. The only exception is a simple change that helps many people. Select the exception in the form and explain who benefits. Maintainers decide whether it qualifies. You can report a bug on your first day.
 
-Please don’t use another form to request a new feature. Thanks for helping us make AntiGem more stable.
+Please don’t use another form to request a new feature. Thanks for helping us make PRIYO CODEX more stable.
 
 ## 1. Is it really an issue?
 
-- **A question** ("How do I…?", "Why does…?") is not an issue. Ask on [Discord](https://discord.gg/pJvvTDTc6G) or in the [WhatsApp community](https://chat.whatsapp.com/IGQX8q9zSVV0RarG70sclV): you get an answer faster there.
-- **Read the docs first.** The [guides on the website](https://antigem.github.io/docs/) explain every screen and setting, and [Troubleshooting](https://antigem.github.io/docs/help/troubleshooting/) and the [FAQ](https://antigem.github.io/docs/help/faq/) answer the common problems.
+- **A question** ("How do I…?", "Why does…?") is not an issue. Ask on [Discord](https://t.me/PRIYO_CODEX) or in the [WhatsApp community](https://t.me/PRIYO_CODEX): you get an answer faster there.
+- **Read the docs first.** The [guides on the website](https://github.com/priyocodex/Ai.PRIYO/blob/main/docs/) explain every screen and setting, and [Troubleshooting](https://github.com/priyocodex/Ai.PRIYO/blob/main/docs/help/troubleshooting/) and the [FAQ](https://github.com/priyocodex/Ai.PRIYO/blob/main/docs/help/faq/) answer the common problems.
 - **File and permission bugs** usually belong in a normal issue. If someone could use the details to access private data or act without permission, [report it privately](SECURITY.md). The guide gives examples of both.
-- **A translation** goes to [AntiGem Languages](https://github.com/antigem/antigem_languages). A **plugin, mini app or pet** goes to its own repository.
+- **A translation** goes to [PRIYO CODEX Languages](https://github.com/priyocodex/Ai.PRIYO_languages). A **plugin, mini app or pet** goes to its own repository.
 
 ## 2. Check before you write
 
-- **Update first.** Install the [latest release](https://github.com/antigem/antigem/releases/latest) and try again. Many problems are already fixed.
-- **Search the [existing issues](https://github.com/antigem/antigem/issues?q=is%3Aissue)**, open and closed. If yours is there, add a 👍 to it, or a comment with **new** details (your phone, your version, what you found). Don't open a second issue, and don't comment only "same here".
+- **Update first.** Install the [latest release](https://github.com/priyocodex/Ai.PRIYO/releases/latest) and try again. Many problems are already fixed.
+- **Search the [existing issues](https://github.com/priyocodex/Ai.PRIYO/issues?q=is%3Aissue)**, open and closed. If yours is there, add a 👍 to it, or a comment with **new** details (your phone, your version, what you found). Don't open a second issue, and don't comment only "same here".
 - **One problem per issue.** Two problems are two issues.
 
 ## 3. Give us what we need
@@ -56,6 +56,6 @@ If you have a fix in mind but can’t test it on your device, describe it here. 
 
 ## What happens next
 
-A maintainer reads the issue, adds labels and may ask questions. A confirmed bug is fixed when we can, by order of how many people it affects and how serious it is. We may close an issue as a duplicate, as "won't fix" when it doesn't fit AntiGem, or as invalid when it doesn't follow this guide. You can reply on a closed issue if you think we got it wrong.
+A maintainer reads the issue, adds labels and may ask questions. A confirmed bug is fixed when we can, by order of how many people it affects and how serious it is. We may close an issue as a duplicate, as "won't fix" when it doesn't fit PRIYO CODEX, or as invalid when it doesn't follow this guide. You can reply on a closed issue if you think we got it wrong.
 
 Be respectful. Everyone here, maintainers included, gives their own time.

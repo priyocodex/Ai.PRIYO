@@ -15,7 +15,7 @@ object GuideWriter {
         fun source(name: String) = sources.single { it.name == "$name.kt" }.readText()
         val strings = (StrictJson.parse(english.readText()) as Map<*, *>)["strings"] as Map<*, *>
         fun label(key: String): String {
-            val value = strings[key.removePrefix("L.")] as? String ?: error("AntiGem guide: missing text $key")
+            val value = strings[key.removePrefix("L.")] as? String ?: error("PRIYO CODEX guide: missing text $key")
             return value.replace(Regex("""\s+"""), " ").trim()
         }
 
@@ -34,7 +34,7 @@ object GuideWriter {
                 id to Page(label(title), if (key.trim() == "\"\"") "" else label(key.trim()))
             }
             val missing = declaration.findAll(entries).map { it.groupValues[1] }.toSet() - result.keys
-            check(result.isNotEmpty() && missing.isEmpty()) { "AntiGem guide: unsupported $type entries $missing" }
+            check(result.isNotEmpty() && missing.isEmpty()) { "PRIYO CODEX guide: unsupported $type entries $missing" }
             return result
         }
 
@@ -53,7 +53,7 @@ object GuideWriter {
             .substringBefore("else ->").replace(Regex("""//[^\n]*"""), "").replace(Regex(""",\s*"""), ",")
         for (line in branches.lines().map { it.trim() }.filter { it.isNotEmpty() }) {
             val target = line.substringAfter("->").trim().substringAfter(" else ")
-            check("->" in line && target in main) { "AntiGem guide: unsupported Settings parent $line" }
+            check("->" in line && target in main) { "PRIYO CODEX guide: unsupported Settings parent $line" }
             for (id in line.substringBefore("->").trim().split(',')) parents[id.trim()] = target
         }
         fun path(section: String, page: String? = null): String {
@@ -61,7 +61,7 @@ object GuideWriter {
             val seen = mutableSetOf<String>()
             var id = section
             while (id != "MAIN") {
-                check(seen.add(id)) { "AntiGem guide: cyclic Settings path at $id" }
+                check(seen.add(id)) { "PRIYO CODEX guide: cyclic Settings path at $id" }
                 id = parents[id] ?: "MAIN"
                 names.add(main.getValue(id).title)
             }
@@ -83,12 +83,12 @@ object GuideWriter {
         ) }.groupBy { it.section to it.page }
         for ((id, page) in grouped.keys) {
             if ((id to page) !in entries) {
-                check(page == null) { "AntiGem guide: unknown Settings subpage $id/$page" }
+                check(page == null) { "PRIYO CODEX guide: unknown Settings subpage $id/$page" }
                 entries[id to null] = path(id) to main.getValue(id).hint
             }
         }
         val settings = buildString {
-            appendLine("# AntiGem $version · Settings")
+            appendLine("# PRIYO CODEX $version · Settings")
             appendLine("English labels follow Settings search. Some controls depend on the device, provider, enabled agents or connection.")
             appendLine("Choose a language or pet before opening its editor. With Ubuntu chroot active, X11 Desktop is directly under Linux integrations.")
             for ((key, info) in entries.entries.sortedBy { it.value.first }) {
@@ -119,15 +119,15 @@ object GuideWriter {
         val skill = """
             ---
             name: antigem
-            description: Answer questions about AntiGem for Android, find settings, explain chat controls and guide users through common workflows.
+            description: Answer questions about PRIYO CODEX for Android, find settings, explain chat controls and guide users through common workflows.
             ---
 
-            # AntiGem $version
+            # PRIYO CODEX $version
 
             Answer in the user's language. Start with the shortest useful action. If there is no question, offer a short tour and ask what they want to do.
 
             - For a setting, search [Settings](references/settings.md) for the option or a related term. Read the nearest preceding heading for its full path. Search terms are aliases. Quote the actual label and suggest Settings search when a page is hard to find.
-            - For workflows, shortcuts and missing options, read [Using AntiGem](references/app.md). Prefer the active agent's own controls. Distinguish the agent, its provider and its selected model.
+            - For workflows, shortcuts and missing options, read [Using PRIYO CODEX](references/app.md). Prefer the active agent's own controls. Distinguish the agent, its provider and its selected model.
             - These files describe the build. They cannot tell you the user's current values or credentials. Check prerequisites before diagnosing a missing feature. If evidence is missing, say what is uncertain instead of inventing a control.
             - Explain how to make a change unless the user asks you to perform it and you have appropriate tools. Never ask for secrets or claim to have changed settings from reading this guide.
         """.trimIndent() + "\n"

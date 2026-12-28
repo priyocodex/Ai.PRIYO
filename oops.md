@@ -1,6 +1,6 @@
 # OOM Crash Analysis & Fix Plan (`2.0.8 (161)`)
 
-Investigation notes from three release OOM crash reports on **AntiGem `2.0.8 (161)`** (`ai.antigem` release, `isChrootEnabled: false`, `Open chat agent: AGY`), which **already includes** the prior chat memory fixes (`23776a9d` `InlineMediaStore`/caches and `8fe846fc` windowed chat loading + `toolPreviews`).
+Investigation notes from three release OOM crash reports on **PRIYO CODEX `2.0.8 (161)`** (`ai.antigem` release, `isChrootEnabled: false`, `Open chat agent: AGY`), which **already includes** the prior chat memory fixes (`23776a9d` `InlineMediaStore`/caches and `8fe846fc` windowed chat loading + `toolPreviews`).
 
 > **Key Android heap context:** All three crashes are on Android 9–16 (API 28–36), where `Bitmap` pixel buffers live in **native** memory. `Memory: used X MB of max 512 MB` in `CrashHandler.kt` (`Runtime.getRuntime().totalMemory() - freeMemory()`) and ART's `growth limit 536870912` measure **pure Java/Kotlin heap** (`ByteArray`, `ByteString`, `String`, Protobuf `Step`, `ByteArrayOutputStream`, `ChatMessage`, etc.).
 

@@ -1,8 +1,8 @@
-# AntiGem Agent
+# PRIYO CODEX Agent
 
 Discussion record · 26 December 2026 · Working name
 
-Build a lightweight Rust coding agent for AntiGem. The phone runs the agent loop and calls a model through the user's chosen API. A user should be able to open a project, choose a model, see exactly what AntiGem will send and decide which tools can run. An API chat should work without installing a coding CLI or setting up Linux.
+Build a lightweight Rust coding agent for PRIYO CODEX. The phone runs the agent loop and calls a model through the user's chosen API. A user should be able to open a project, choose a model, see exactly what PRIYO CODEX will send and decide which tools can run. An API chat should work without installing a coding CLI or setting up Linux.
 
 This records the goals, tradeoffs and proposals from the discussion. The detailed architecture, platform matrix and implementation plan are still open. All sizes, timings and limits below are **unmeasured starting points**.
 
@@ -13,7 +13,7 @@ This records the goals, tradeoffs and proposals from the discussion. The detaile
 - Support ordinary tool calls and multi-step workflows. The model should be able to combine tools, branch on results and process data locally without writing JavaScript.
 - Support both eager and lazy loading for Model Context Protocol (MCP) servers and tools.
 - Keep a primary agent responsible for the task. Give specialists focused assignments and bring their reports back to the parent. Treat switching the whole conversation as an explicit choice, especially after a usage limit.
-- Reuse AntiGem's existing agent integrations directly. The separate [Agent Client Protocol (ACP) proposal](../acp_docs/README.md) would extend delegation to additional agents.
+- Reuse PRIYO CODEX's existing agent integrations directly. The separate [Agent Client Protocol (ACP) proposal](../acp_docs/README.md) would extend delegation to additional agents.
 
 ## Phone footprint and portability
 
@@ -27,7 +27,7 @@ The motivation was the experience of installing agents that can take 150 MB or m
 | Local agent startup | Under 100 ms, measured separately from network and model latency |
 | Constrained device of interest | A phone with 2 GB RAM |
 
-The main targets are `armeabi-v7a` and `arm64-v8a`. Rust has [Android targets](https://doc.rust-lang.org/rustc/platform-support/android.html) for both and for the separate x86_64 build discussed. AntiGem's [current ARM packaging](../../app/build.gradle.kts) allows 32-bit installs, but the bundled Linux environment and local bridge are arm64. The 32-bit goal is direct API chat and compatible Android tools without that dependency. Terminal, chroot, external CLIs and individual MCP servers each need a usable runtime on the selected host.
+The main targets are `armeabi-v7a` and `arm64-v8a`. Rust has [Android targets](https://doc.rust-lang.org/rustc/platform-support/android.html) for both and for the separate x86_64 build discussed. PRIYO CODEX's [current ARM packaging](../../app/build.gradle.kts) allows 32-bit installs, but the bundled Linux environment and local bridge are arm64. The 32-bit goal is direct API chat and compatible Android tools without that dependency. Terminal, chroot, external CLIs and individual MCP servers each need a usable runtime on the selected host.
 
 One proposal is to load a Rust library through JNI on demand, reuse the Android app's networking, storage and UI, and avoid an extra idle service. Keep heavyweight tools optional. Account for external agents and servers separately when measuring actual resource use. See the [phone performance guide](../multiplatform_guide/ANDROID.md).
 
@@ -37,7 +37,7 @@ One proposal is to load a Rust library through JNI on demand, reuse the Android 
 | --- | --- |
 | Agent profiles | Named presets with their own role, prompt, model, provider, tools, permissions and limits. Allow project and chat overrides. |
 | System prompt | Replace it completely or leave it empty. Independently include or exclude global instructions, project files such as `AGENTS.md`, memory, skills, app and environment context, and server instructions. |
-| Request inspection | Preview the assembled messages and tool definitions after expansion. Inspect requests, streamed responses, usage and errors with credentials redacted. Distinguish what AntiGem sends from any instructions the provider adds. |
+| Request inspection | Preview the assembled messages and tool definitions after expansion. Inspect requests, streamed responses, usage and errors with credentials redacted. Distinguish what PRIYO CODEX sends from any instructions the provider adds. |
 | API settings | Base URL, API key, model ID, custom headers and body parameters, temperature, reasoning effort, output limit and context budget where supported. |
 | Tools | Choose built-ins and MCP tools, customize descriptions, define custom tools, inspect resolved arguments and set Allow, Ask or Deny per tool. Show edits, commands, results and approvals in chat. |
 | Context and cost | Choose compaction behavior, visible context sources, tool output limits, maximum calls per turn and token or spending budgets. Preview what would leave the current provider or host. |
@@ -46,7 +46,7 @@ An example profile could allow project reads and search, ask before edits and co
 
 ## Tool calls and MCP
 
-In ordinary [function calling](https://developers.openai.com/api/docs/guides/function-calling), the model requests a tool by name and supplies arguments. AntiGem collects the complete call, validates it, checks permissions, executes it and returns a result linked to the original call ID. Models can request several independent calls in one response. When the next action depends on a result, another model round trip is often needed.
+In ordinary [function calling](https://developers.openai.com/api/docs/guides/function-calling), the model requests a tool by name and supplies arguments. PRIYO CODEX collects the complete call, validates it, checks permissions, executes it and returns a result linked to the original call ID. Models can request several independent calls in one response. When the next action depends on a result, another model round trip is often needed.
 
 The idea from [OpenCode's Code Mode](https://opencode.ai/docs/tools) is to let the model describe an entire workflow in one response. For example, list issues, filter high-priority ones, fetch their details concurrently, extract titles and create a note only if matches exist. Intermediate output stays local unless the workflow passes it to another service. The model can receive just the selected result or a short error report.
 
@@ -64,13 +64,13 @@ Separate when a server starts from when its tool schemas enter the model's conte
 
 Possible model-facing tools are `search_tools`, `describe_tools` and `execute_workflow`. Scope discovery to the current host, profile and grants. Refresh stale entries when the tool list changes. Prefer structured MCP results. Some existing handlers, including [Notes](../../app/src/main/java/ai/antigem/data/notes/NotesMcp.kt), return JSON inside text. Parse known formats, preserve ordinary text and handle tool errors explicitly.
 
-AntiGem already has an [in-process MCP path for Mini Apps](../../app/src/main/java/ai/antigem/data/remote/AndroidLocalBridgeServer.kt) and an ordered [browser batch tool](../../app/src/main/java/ai/antigem/ui/browser/mcp/BrowserMcp.kt). These are useful examples. Agent calls need their own session identity and authorization, including when one workflow crosses servers.
+PRIYO CODEX already has an [in-process MCP path for Mini Apps](../../app/src/main/java/ai/antigem/data/remote/AndroidLocalBridgeServer.kt) and an ordered [browser batch tool](../../app/src/main/java/ai/antigem/ui/browser/mcp/BrowserMcp.kt). These are useful examples. Agent calls need their own session identity and authorization, including when one workflow crosses servers.
 
 ### Rhai, CEL and execution modes
 
 The leading candidate for programmable calls is [Rhai](https://rhai.rs/book/about/features.html), a scripting language embedded in Rust. The proposed **Native** mode exposes ordinary tools, **Code Mode** accepts a script and **Hybrid** offers both. Hybrid was suggested as a default. Native remains valuable for simple tasks and models that struggle with Rhai syntax.
 
-This example shows what a model could send to `execute_workflow` to pin recent checklists with at least three unfinished tasks. AntiGem would supply `mcp()`, normalize successful results and surface failures. Each write still goes through the user's permission policy.
+This example shows what a model could send to `execute_workflow` to pin recent checklists with at least three unfinished tasks. PRIYO CODEX would supply `mcp()`, normalize successful results and surface failures. Each write still goes through the user's permission policy.
 
 ```rhai
 let recent = mcp("notes_mcp.notes_list", #{ kind: "todo", limit: 5 });
@@ -105,12 +105,12 @@ Keep the primary agent in charge of the conversation. For a focused task, give a
 | Kind of child | How it could run |
 | --- | --- |
 | Another Rust API profile | An asynchronous task in the same engine. Share connection pools, storage and permitted services. Give each child a separate prompt, model, context, history, budget and cancellation handle. |
-| Existing AntiGem agent | Drive Codex, Claude Code, OpenCode, Antigravity or DeepSeek Harness through its existing integration. Each keeps its login, native session and runtime requirements. **ACP is optional for these agents.** |
+| Existing PRIYO CODEX agent | Drive Codex, Claude Code, OpenCode, Antigravity or DeepSeek Harness through its existing integration. Each keeps its login, native session and runtime requirements. **ACP is optional for these agents.** |
 | Additional ACP agent | Use a configured ACP profile on a host where the executable or adapter can run. Capabilities depend on the agent, protocol version and host permissions. |
 
 The Teams [EngineRunner](../../app/src/main/java/ai/antigem/data/teams/engine/EngineRunner.kt) and [EngineSession implementations](../../app/src/main/java/ai/antigem/data/teams/engine/EngineSessions.kt) already drive native chats without a dedicated screen. They provide a starting point for sharing delegation with Teams and Jarvis. Keep the existing [offline Local agent](../multiplatform_guide/20.md) isolated from online requests and tool access.
 
-Ideas for the shared controls include `spawn_agent`, `send_agent_message`, `get_status`, `wait_agent`, `wait_agents`, `get_result`, `cancel_agent` and `resume_agent`. These names illustrate the desired behavior. A user could address a specialist directly with an agent mention, or allow the primary model to delegate through a tool or Rhai. A future AntiGem MCP server could expose the same operations to compatible external agents so delegation works in either direction.
+Ideas for the shared controls include `spawn_agent`, `send_agent_message`, `get_status`, `wait_agent`, `wait_agents`, `get_result`, `cancel_agent` and `resume_agent`. These names illustrate the desired behavior. A user could address a specialist directly with an agent mention, or allow the primary model to delegate through a tool or Rhai. A future PRIYO CODEX MCP server could expose the same operations to compatible external agents so delegation works in either direction.
 
 Start conservatively with two simultaneous children as a candidate default. Limit nesting, prevent delegation cycles, cap total cost across the task tree and allow cancellation from the parent. Keep child permissions within the parent's grants. Show which agent requested an approval. Coordinate overlapping file edits or use isolated worktrees. Each child can consume additional requests, tokens and quota. External agents also consume their own RAM. Release inactive sessions where reliable restoration is available.
 
@@ -120,7 +120,7 @@ The [universal ACP discussion](../acp_docs/README.md) covers user-added agents, 
 
 | Role | Purpose |
 | --- | --- |
-| AntiGem as ACP client | Let a user select a compatible external agent directly, even when the Rust API agent is unused. |
+| PRIYO CODEX as ACP client | Let a user select a compatible external agent directly, even when the Rust API agent is unused. |
 | Rust agent as ACP agent | Optionally expose the same core to other editors or hosts, for example through a future `antigem-agent --acp` entry point. A standalone CLI was also discussed. |
 | Agent as MCP client | Discover and call tools on servers the user authorized for the session. |
 
@@ -151,7 +151,7 @@ On the first cross-agent handoff, Claude gets the new request and a selection of
 - [Portable handoffs](https://github.com/pingdotgg/t3code/blob/main/docs/user/portable-handoffs.md) omit previous attachments, internal reasoning and raw tool state. References let the receiving agent retrieve omitted items. A constraint buried in the middle can still be missed.
 - When a previous native session can resume, [T3 can select just the intervening turns](https://github.com/pingdotgg/t3code/blob/main/apps/server/src/orchestration-v2/Orchestrator.ts#L10838-L10940). [Delegated tasks](https://github.com/pingdotgg/t3code/blob/main/docs/user/subagents.md) are a separate way to involve another agent while keeping the primary session.
 
-### Token cost and control in AntiGem
+### Token cost and control in PRIYO CODEX
 
 Four fresh handoffs carrying 16K tokens each would send roughly 64K history tokens before any new replies. Sending only missed messages reduces transfer size. Billing depends on the provider. For example, [OpenAI charges for earlier input in a response chain](https://developers.openai.com/api/docs/guides/conversation-state), and [prompt cache reuse](https://developers.openai.com/api/docs/guides/prompt-caching) can change with model selection or compaction. Track reported usage and label estimates or missing figures.
 
@@ -167,7 +167,7 @@ One idea is a rolling summary of the objective, user constraints, decisions and 
 
 Support OpenAI-compatible Chat Completions, OpenAI Responses, Anthropic Messages, Gemini and custom endpoints through provider adapters. Normalize streamed text, provider-exposed reasoning, tool calls, usage, errors and completion for the existing chat UI. Preserve the provider-specific IDs, ordering and continuation data needed to resume. Keep partial tool arguments buffered until the complete call is available.
 
-On Android, a proposed transport is a dedicated, reusable OkHttp client for provider traffic. AntiGem [already includes OkHttp and SSE](../../app/build.gradle.kts). Reuse connections, negotiate HTTP/2 where available and parse [streaming events](https://developers.openai.com/api/docs/guides/streaming-responses) incrementally. Keep provider credentials separate from bridge and hub authentication. Bound concurrent requests, handle cancellation, timeouts and rate limits, and back off on safe retries. A standalone Rust host may need its own transport.
+On Android, a proposed transport is a dedicated, reusable OkHttp client for provider traffic. PRIYO CODEX [already includes OkHttp and SSE](../../app/build.gradle.kts). Reuse connections, negotiate HTTP/2 where available and parse [streaming events](https://developers.openai.com/api/docs/guides/streaming-responses) incrementally. Keep provider credentials separate from bridge and hub authentication. Bound concurrent requests, handle cancellation, timeouts and rate limits, and back off on safe retries. A standalone Rust host may need its own transport.
 
 ### Three views of a conversation
 
@@ -177,11 +177,11 @@ On Android, a proposed transport is a dedicated, reusable OkHttp client for prov
 | Chat screen | A small recent window, initially around 30–50 messages. Page older messages and load full tool output on demand. |
 | Model request | Enabled instructions, selected project context and memory, a summary if enabled, recent turns, relevant tool results and the new request. Preserve tool calls with their results. |
 
-SQLite with write-ahead logging (WAL) is the preferred candidate. It supports concurrent reads and a serialized writer with short transactions. AntiGem's [TeamsDb](../../app/src/main/java/ai/antigem/data/teams/store/TeamsDb.kt) uses Android SQLite. The [Local chat store](../../app/src/main/java/ai/antigem/data/agent/local/LocalChatStore.kt) rewrites a JSON file per conversation. JSONL favors appends but needs separate indexing for efficient queries. RocksDB adds a native dependency. See [Android's SQLite guidance](https://developer.android.com/topic/performance/sqlite-performance-best-practices).
+SQLite with write-ahead logging (WAL) is the preferred candidate. It supports concurrent reads and a serialized writer with short transactions. PRIYO CODEX's [TeamsDb](../../app/src/main/java/ai/antigem/data/teams/store/TeamsDb.kt) uses Android SQLite. The [Local chat store](../../app/src/main/java/ai/antigem/data/agent/local/LocalChatStore.kt) rewrites a JSON file per conversation. JSONL favors appends but needs separate indexing for efficient queries. RocksDB adds a native dependency. See [Android's SQLite guidance](https://developer.android.com/topic/performance/sqlite-performance-best-practices).
 
 The records discussed include threads, agent profiles and native sessions, messages and parts, turns and child runs, API request attempts, tool calls and approvals, handoffs, summaries, usage, attachments and project checkpoint references. Store large outputs and media in private files. Consider SQLite full-text search for history. Table layout and migrations remain open.
 
-AntiGem currently fixes [AgentKind](../../chat-models/src/main/java/ai/antigem/domain/model/AgentKind.kt) when a conversation starts. A shared timeline could keep a stable AntiGem thread ID above the native conversations. Record the actual agent and model per turn. Bind each native session to the right project, profile, account and host, including its native ID and last confirmed turn. Preserve existing chats and avoid sending queued work to a new profile by accident.
+PRIYO CODEX currently fixes [AgentKind](../../chat-models/src/main/java/ai/antigem/domain/model/AgentKind.kt) when a conversation starts. A shared timeline could keep a stable PRIYO CODEX thread ID above the native conversations. Record the actual agent and model per turn. Bind each native session to the right project, profile, account and host, including its native ID and last confirmed turn. Preserve existing chats and avoid sending queued work to a new profile by accident.
 
 ### Interrupted turns
 

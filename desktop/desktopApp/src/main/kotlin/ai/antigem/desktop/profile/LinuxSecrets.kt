@@ -64,7 +64,7 @@ internal class LinuxSecrets : CredentialStore {
             try {
                 password.write(0, encoded, 0, encoded.size)
                 password.setByte(encoded.size.toLong(), 0)
-                val ok = api.secret_password_store_sync(schema, null, "AntiGem bridge", password,
+                val ok = api.secret_password_store_sync(schema, null, "PRIYO CODEX bridge", password,
                     null, error, "scope", key, null)
                 if (ok != 0) Access.Ready(Unit) else Access.Problem.UNAVAILABLE
             } finally {

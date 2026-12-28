@@ -96,7 +96,7 @@ Interceptor, so the engine (~7.4 MB xz, ~29 MB unpacked) isn't packed into the n
 saves all of it for everyone who doesn't use the feature, so the merge was dropped.)
 
 - **Version:** The committed `version` in `netcap/release.json` changes when netcap changes.
-- **URL pattern:** `https://github.com/antigem/antigem/releases/download/netcap-v<version>/netcap-<version>-android-<arch>.xz`,
+- **URL pattern:** `https://github.com/priyocodex/Ai.PRIYO/releases/download/netcap-v<version>/netcap-<version>-android-<arch>.xz`,
   `arch` = `arm64` (phone APKs) or `amd64` (x86_64 APK). Its own release tag, not an app release (`--latest=false`).
 - **Releases are automatic:** the app's release workflow runs `scripts/netcap_release/netcap_release.sh ci` before
   building the APKs. When `netcap-v<version>` doesn't exist it builds both files (`-trimpath -buildvcs=false`) and
@@ -108,7 +108,7 @@ saves all of it for everyone who doesn't use the feature, so the merge was dropp
   uses the published files and `build` followed by `pin --local` uses your own build.
 - **Engine startup.** `NetcapBinary` checks the executable against the APK's hash before each launch. The old
   `bin/netcap` path also belongs to Termux's `libcap-ng`, whose command rejects `serve`. A matching legacy engine
-  is copied to `bin/antigem-netcap` without changing the old path. Otherwise AntiGem uses the bundled engine or
+  is copied to `bin/antigem-netcap` without changing the old path. Otherwise PRIYO CODEX uses the bundled engine or
   downloads the pinned archive, verifies it before extraction and checks the executable before renaming it into place.
   A failed update leaves the previous executable in place.
 - **When updates run.** Settings → Network Interceptor offers Download when the release pin changes. An engine

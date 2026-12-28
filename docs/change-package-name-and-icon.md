@@ -1,4 +1,4 @@
-# Customize the AntiGem package ID, app name and icon
+# Customize the PRIYO CODEX package ID, app name and icon
 
 You can change the package ID and launcher name with build flags. Leave the source files in place.
 After [setting up the build tools](../README.md#building-from-source), run **one** of these commands from the repository root.
@@ -28,7 +28,7 @@ Gradle checks the ID before building. The same rules apply to debug and release 
 
 For example, `io.mycoder` and `dev.agentx` both fit. `my.app` is too short and `com.example.myapp` is too long.
 
-Termux binaries contain paths such as `/data/data/com.termux/files/usr`. AntiGem replaces the package ID
+Termux binaries contain paths such as `/data/data/com.termux/files/usr`. PRIYO CODEX replaces the package ID
 byte for byte when setting up Linux. Matching the length of `com.termux` lets it rewrite paths without moving
 the rest of the binary.
 
@@ -42,10 +42,10 @@ build commands.
 
 | Build | Package ID | Launcher name |
 |---|---|---|
-| Debug, arm64 | `ai.antidev` | AntiGem Dev |
-| Debug, x86_64 | `ai.antigem` | AntiGem Dev |
-| Stable release | `ai.antigem` | AntiGem |
-| Beta release | `ai.antigem` | AntiGem Beta |
+| Debug, arm64 | `ai.antidev` | PRIYO CODEX Dev |
+| Debug, x86_64 | `ai.antigem` | PRIYO CODEX Dev |
+| Stable release | `ai.antigem` | PRIYO CODEX |
+| Beta release | `ai.antigem` | PRIYO CODEX Beta |
 | Alpha release | `ai.antialp` | Alpha |
 
 The highest `version_code` in [version.json](../version.json) selects the release channel. Changing the ID
@@ -75,7 +75,7 @@ ALPHA_APP_NAME: "My Coder"
 ```
 
 The workflow passes them to all three Alpha APK builds. Stable and beta use the defaults above.
-APK filenames keep the `AntiGem-v<version>` prefix so the updater can locate each variant.
+APK filenames keep the `PRIYO CODEX-v<version>` prefix so the updater can locate each variant.
 
 ## 3. Change the app name
 
@@ -117,7 +117,7 @@ Optional, for a complete rebrand:
 |---|---|
 | `app/src/main/res/drawable-{mdpi,hdpi,xhdpi,xxhdpi,xxxhdpi}/ic_notif_antigem.png` | the small notification icon (white-on-transparent PNGs; avoid XML vectors/adaptive icons so OEM SystemUIs like Infinix XOS don't reject them) |
 | `app/src/main/res/drawable/splash_prism_animated.xml` | the animated logo of the start screen |
-| `app/src/main/res/drawable/splash_wordmark.xml` | the "AntiGem" wordmark under it (Android 12+) |
+| `app/src/main/res/drawable/splash_wordmark.xml` | the "PRIYO CODEX" wordmark under it (Android 12+) |
 | `app/src/main/res/drawable/splash_background.xml`, `res/values/splash_colors.xml` | the start screen's background |
 | `app/src/main/res/drawable/ic_termux_foreground.xml`, `ic_termux_background.xml` | the icon of the "Termux" classic terminal entry |
 
@@ -137,9 +137,9 @@ or its passwords. Debug builds use Android Studio's debug key and need nothing.
 
 ---
 
-## 6. Running next to the real AntiGem on one phone
+## 6. Running next to the real PRIYO CODEX on one phone
 
-The build selects local ports automatically. A custom release can run alongside stable AntiGem and AntiGem Dev.
+The build selects local ports automatically. A custom release can run alongside stable PRIYO CODEX and PRIYO CODEX Dev.
 
 | Build | Bridge | Hub | Browser MCP |
 |---|---:|---:|---:|
@@ -148,23 +148,23 @@ The build selects local ports automatically. A custom release can run alongside 
 | Alpha or any other release ID | 1240 | 1241 | 8769 |
 
 Two apps in the same row can compete for the same ports. For example, a custom debug app shares ports
-with AntiGem Dev, and a custom release shares ports with Alpha. Stop one before running the other.
+with PRIYO CODEX Dev, and a custom release shares ports with Alpha. Stop one before running the other.
 On rooted phones, the Ubuntu chroot also uses the shared base directory `/data/local/antigem`.
 
-## 7. Other things that still point at AntiGem
+## 7. Other things that still point at PRIYO CODEX
 
 Before distributing your own build, review these separately.
 
 - **Updates.** [PublishedUpdates.kt](../app/src/main/java/ai/antigem/data/updater/PublishedUpdates.kt) reads
-  AntiGem’s `published.json`. For your own updates, change the feed, release metadata and APK URLs to your
+  PRIYO CODEX’s `published.json`. For your own updates, change the feed, release metadata and APK URLs to your
   repository. Publish only releases signed with your key and built with your ID.
-- **Links.** The Alpha notice, About page and crash reporter still link to AntiGem’s releases and issue tracker.
+- **Links.** The Alpha notice, About page and crash reporter still link to PRIYO CODEX’s releases and issue tracker.
 - **Companion apps.** The flags apply to the main app. Termux:X11 and Termux:API are separate projects.
 
 ## 8. After installing the app
 
-Open the new app and set up Linux in its own data directory. AntiGem adapts the Termux bootstrap, paths in
-stable AntiGem backups and the bundled backup, restore and Git helper scripts to the installed ID.
+Open the new app and set up Linux in its own data directory. PRIYO CODEX adapts the Termux bootstrap, paths in
+stable PRIYO CODEX backups and the bundled backup, restore and Git helper scripts to the installed ID.
 
 Some `termux-tools` scripts in a restored environment may still refer to the original app. Reinstalling
 `termux-tools` can refresh those scripts. Commands that explicitly target a class such as

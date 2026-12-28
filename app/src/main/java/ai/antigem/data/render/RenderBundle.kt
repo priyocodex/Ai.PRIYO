@@ -38,7 +38,7 @@ object RenderBundle {
 
     const val BUNDLE_TAG = "render-v1"
     private const val ZIP_NAME = "antigem-render-bundle-v1.zip"
-    const val BUNDLE_URL = "https://github.com/antigem/antigem/releases/download/$BUNDLE_TAG/$ZIP_NAME"
+    const val BUNDLE_URL = "https://github.com/priyocodex/Ai.PRIYO/releases/download/$BUNDLE_TAG/$ZIP_NAME"
     /** SHA-256 of [ZIP_NAME] as built by scripts/render_bundle/build_render_bundle.sh: anything else is refused. */
     private const val BUNDLE_SHA256 = "c5e97bbeba24d2970c8c4a7ad502ac8c4292b9ef3db5eac64287913ce954f34a"
     /** Its size in bytes (progress when the server sends no length, and shown before downloading). */
@@ -324,7 +324,7 @@ object RenderBundle {
         // Mermaid always renders (bundled copy, or the same version from the internet)
         lines += "- ```mermaid: Mermaid ${RenderComponent.MERMAID.version}" + if (RenderComponent.MERMAID in on) " (offline)" else " (loaded from the internet)"
         return buildString {
-            append("## Extra blocks this chat renders (AntiGem $BUNDLE_TAG)\n")
+            append("## Extra blocks this chat renders (PRIYO CODEX $BUNDLE_TAG)\n")
             append(lines.joinToString("\n"))
             if (canReadFiles && _installed.value && guideFile().isFile) {
                 append("\nFull syntax, examples and limits: ${guideFile().absolutePath} (read it before writing a block you are unsure of).")

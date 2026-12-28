@@ -1,6 +1,6 @@
 # Running commands by conversation
 
-AntiGem tracks active shell commands separately from chat rows. A long chat can open at the end, fetch older history or discard an older page without searching the transcript for background work. Completed commands and output stay in the existing tool cards.
+PRIYO CODEX tracks active shell commands separately from chat rows. A long chat can open at the end, fetch older history or discard an older page without searching the transcript for background work. Completed commands and output stay in the existing tool cards.
 
 ## Sources and Stop behavior
 

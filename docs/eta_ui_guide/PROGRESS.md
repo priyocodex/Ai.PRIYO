@@ -182,7 +182,7 @@ Source only. Compilation, tests and phone review pending. Check both menus, regu
 
 ### 2026-12-23 · Sidebar, attachments and Settings previews
 
-Compared Mangi-11’s pinned Eta [ConversationPaneChrome](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/pane/ConversationPaneChrome.kt#L876-L933), [AgentChatFileAttachments](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/chat/AgentChatFileAttachments.kt#L191-L307), [AdaptiveTopAppBar](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/AdaptiveTopAppBar.kt) and [AppearanceSettingsScreen](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/screens/settings/AppearanceSettingsScreen.kt#L388-L451) (GPLv3). For [#441](https://github.com/antigem/antigem/issues/441), AntiGem keeps its solid drawer dock and uses 24 dp Material icons for More and Settings. The composer popup fits its four labels and shares the same actions with the small-window sheet. Send, Stop and the agent controls are unchanged.
+Compared Mangi-11’s pinned Eta [ConversationPaneChrome](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/pane/ConversationPaneChrome.kt#L876-L933), [AgentChatFileAttachments](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/chat/AgentChatFileAttachments.kt#L191-L307), [AdaptiveTopAppBar](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/AdaptiveTopAppBar.kt) and [AppearanceSettingsScreen](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/screens/settings/AppearanceSettingsScreen.kt#L388-L451) (GPLv3). For [#441](https://github.com/priyocodex/Ai.PRIYO/issues/441), AntiGem keeps its solid drawer dock and uses 24 dp Material icons for More and Settings. The composer popup fits its four labels and shares the same actions with the small-window sheet. Send, Stop and the agent controls are unchanged.
 
 The Settings header covers rows under the expanded title even on reverse scroll. The right edge preview opens in place, and the grip crops a full circle for Half-moon in both the sample and the real switcher. The position trial shares the synthetic chat. Text size and Custom fonts share samples, Sidebar uses the drawer title renderer, and Chat links keeps the chosen destination visible at narrow widths.
 
@@ -342,7 +342,7 @@ Android debug compilation succeeded on December 21. All 18 targeted unit tests p
 
 ### 2026-12-21 · Tool image grouping
 
-For [#415](https://github.com/antigem/antigem/issues/415), compared the work grouping rule in Mangi-11’s [Eta AgentChatBody.kt](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/chat/AgentChatBody.kt#L1074-L1077) (GPLv3). AntiGem now folds tool attachments with the surrounding work while keeping generated images, direct image outputs, decisions and notices visible. This applies to every agent using the Android chat feed.
+For [#415](https://github.com/priyocodex/Ai.PRIYO/issues/415), compared the work grouping rule in Mangi-11’s [Eta AgentChatBody.kt](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/chat/AgentChatBody.kt#L1074-L1077) (GPLv3). AntiGem now folds tool attachments with the surrounding work while keeping generated images, direct image outputs, decisions and notices visible. This applies to every agent using the Android chat feed.
 
 Android debug compilation succeeded on December 21. All three `StepGroupsTest` cases passed with no skips. Phone review remains pending. With Fold after set to 2, check that alternating thoughts and screenshots collapse into one pill and that opening the pill and tool card reveals the screenshot.
 
@@ -440,7 +440,7 @@ Added source tests for saved values, limits and panel radii. Compilation, tests 
 
 ### 2026-12-20 · Liquid glass and preview
 
-For [issue #394](https://github.com/antigem/antigem/issues/394), Android keeps the saved Glass effects choice and the three blur strengths. Liquid glass starts off, including after migration from the old LIQUID preference. Enabling it requires typing `iknowitmaycauselag` after a performance warning. Turning off either switch clears consent and retains the adjustment values.
+For [issue #394](https://github.com/priyocodex/Ai.PRIYO/issues/394), Android keeps the saved Glass effects choice and the three blur strengths. Liquid glass starts off, including after migration from the old LIQUID preference. Enabling it requires typing `iknowitmaycauselag` after a performance warning. Turning off either switch clears consent and retains the adjustment values.
 
 The shared renderer applies saturation, refraction and tint to existing sampled controls, menus, sheets, composer and navigation pills. Liquid uses 30% of the standard panel radius at each strength to retain detail at the rim. Progressive bands keep their existing blur. Miuix 0.9.5-rc06 disables shading inside GlassIconButton, so Liquid uses a shaded panel in the shared circle button. Ordinary Material controls and surfaces without a backdrop retain their existing treatment.
 
@@ -450,7 +450,7 @@ Added source tests for defaults and optical units. Compilation, tests and device
 
 ### 2026-12-20 · 8.6–8.7 follow-up · Installer scrolling and terminal drawer
 
-[Issue #350](https://github.com/antigem/antigem/issues/350) shows the v2.0.9 installer clipping the Base Minimum option and hiding the bottom actions. The old dialog scrolls only its log. Since the 8.6 rewrite, the Settings entry uses the shared installer with a vertically scrollable body that includes the source choices and bottom actions. Reviewed the released and current source. Phone review is pending.
+[Issue #350](https://github.com/priyocodex/Ai.PRIYO/issues/350) shows the v2.0.9 installer clipping the Base Minimum option and hiding the bottom actions. The old dialog scrolls only its log. Since the 8.6 rewrite, the Settings entry uses the shared installer with a vertically scrollable body that includes the source choices and bottom actions. Reviewed the released and current source. Phone review is pending.
 
 The shared terminal drawer now shows Keyboard, New session and Close all in the main app, floating window and standalone terminal. Terminal preferences are available from Settings → Terminal. The drawer keeps its Termux layout. Compared the installer’s scroll structure with the bounded dialog content in [Mangi-11’s Eta ItemDescriptionDialog.kt at 0fbbd4b](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/components/ItemDescriptionDialog.kt#L38-L68) (GPLv3).
 
@@ -458,7 +458,7 @@ Phone review should compare the drawer across terminal entry points and scroll t
 
 ### 2026-12-20 · Phase 4 follow-up · Chat text direction
 
-The English replies shown in [issue #330](https://github.com/antigem/antigem/issues/330) inherited the Arabic interface’s RTL direction. Reply prose now uses the first strong character to determine its direction, with the interface direction as a fallback. Code uses a left-to-right base direction. Code blocks scroll from the first column in chat and fullscreen, and fullscreen line numbers sit on the left.
+The English replies shown in [issue #330](https://github.com/priyocodex/Ai.PRIYO/issues/330) inherited the Arabic interface’s RTL direction. Reply prose now uses the first strong character to determine its direction, with the interface direction as a fallback. Code uses a left-to-right base direction. Code blocks scroll from the first column in chat and fullscreen, and fullscreen line numbers sit on the left.
 
 Compared the horizontal code viewport in Mangi-11’s [Eta MarkdownContent.kt at 0fbbd4b](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/markdown/MarkdownContent.kt#L288-L334) (GPLv3). AntiGem applies its own text-direction rules and scopes the left-to-right layout to the code viewport.
 
@@ -1915,7 +1915,7 @@ Source changes only. Phone review should open the picker from both locations, vi
 
 ### 2026-12-20 · IDE Find in Files
 
-The project drawer adds Search beside Explorer and Git for [issue #353](https://github.com/antigem/antigem/issues/353). Search groups saved-file matches and selects the matching text when a result opens in the editor. The replacement dialog shows changed lines per file and asks which files to apply. The bridge limits search results, respects ignore rules, and checks the file again before committing each replacement.
+The project drawer adds Search beside Explorer and Git for [issue #353](https://github.com/priyocodex/Ai.PRIYO/issues/353). Search groups saved-file matches and selects the matching text when a result opens in the editor. The replacement dialog shows changed lines per file and asks which files to apply. The bridge limits search results, respects ignore rules, and checks the file again before committing each replacement.
 
 The IDE adapts the Sidebar and More symbols and anchored popup from the local checkout of Mangi-11’s [Eta AgentAppShell.kt at 0fbbd4b](https://github.com/Mangi-11/Eta/blob/0fbbd4b0b1a3559815bbc3f2cb830db529775e95/app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentAppShell.kt#L365-L493) (GPLv3). The editor and file-row overflow reuse the Notes menu host with its solid surface. The drawer keeps its width and the editor keeps its layout. The IDE toolbar chat shortcut was removed from the main and floating windows.
 

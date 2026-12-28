@@ -10,7 +10,7 @@ body:
         "It doesn't work" or "App not working" without details will be **closed**.
         Tell us **what** you did, **when** it happened, **what** you expected and **what** happened instead.
 
-        Ordinary file and permission bugs belong here. If the steps could let someone access private data or act without permission, [report it privately](https://github.com/antigem/antigem/blob/main/SECURITY.md).
+        Ordinary file and permission bugs belong here. If the steps could let someone access private data or act without permission, [report it privately](https://github.com/priyocodex/Ai.PRIYO/blob/main/SECURITY.md).
 
         - App **crashed** (the "AntiGem stopped" screen)? Use **💥 Crash** instead.
         - Problem **installing** the APK or **setting up** the Linux environment? Use **📦 Install / setup problem**.
@@ -21,11 +21,11 @@ body:
     attributes:
       label: Before you start
       options:
-        - label: I read the [issue guide](https://github.com/antigem/antigem/blob/main/ISSUE_GUIDE.md). I understand that missing app versions cause immediate closure and I have 7 days to reply to a request for details.
+        - label: I read the [issue guide](https://github.com/priyocodex/Ai.PRIYO/blob/main/ISSUE_GUIDE.md). I understand that missing app versions cause immediate closure and I have 7 days to reply to a request for details.
           required: true
-        - label: I searched the [existing issues](https://github.com/antigem/antigem/issues?q=is%3Aissue) and this is not a duplicate.
+        - label: I searched the [existing issues](https://github.com/priyocodex/Ai.PRIYO/issues?q=is%3Aissue) and this is not a duplicate.
           required: true
-        - label: I am on the [latest release](https://github.com/antigem/antigem/releases/latest), or I wrote below why I can't update.
+        - label: I am on the [latest release](https://github.com/priyocodex/Ai.PRIYO/releases/latest), or I wrote below why I can't update.
           required: true
 
   - type: input

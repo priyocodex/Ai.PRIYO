@@ -46,7 +46,7 @@ import ai.antigem.i18n.L
  * Agents build with the `adev` command (a command in the container with the tools on PATH) and create projects
  * with `adev-new`.
  *
- * When AntiGem's Ubuntu chroot is the phone's runtime, the tools install into the chroot itself instead (the same
+ * When PRIYO CODEX's Ubuntu chroot is the phone's runtime, the tools install into the chroot itself instead (the same
  * script, run there as root: see [ChrootSetup]), with Ubuntu's own arm64 aapt2, adb, fastboot and qemu-user.
  */
 object AndroidDevManager {
@@ -133,7 +133,7 @@ object AndroidDevManager {
     data class State(
         val ready: Boolean = false,
         val bootstrapInstalled: Boolean = false,
-        /** The tools live in the Ubuntu chroot (the phone's runtime), not in a proot container of AntiGem's environment. */
+        /** The tools live in the Ubuntu chroot (the phone's runtime), not in a proot container of PRIYO CODEX's environment. */
         val chroot: Boolean = false,
         /** Where projects go: ~/AndroidProjects of the Termux home, or of the chroot user's home. */
         val projectsDir: String? = null,
@@ -761,7 +761,7 @@ object AndroidDevManager {
     }
 
     private suspend fun httpGet(url: String): String = withContext(Dispatchers.IO) {
-        val request = Request.Builder().url(url).header("User-Agent", "AntiGem/${BuildConfig.VERSION_NAME}").build()
+        val request = Request.Builder().url(url).header("User-Agent", "PRIYO_CODEX/${BuildConfig.VERSION_NAME}").build()
         http.newCall(request).execute().use { response ->
             if (response.code == 404) throw IllegalStateException(L.androiddev.manager.notFoundUrlIsTheRepository(url))
             if (!response.isSuccessful) throw IllegalStateException(L.androiddev.manager.downloadFailedHttpCodeUrl(response.code, url))

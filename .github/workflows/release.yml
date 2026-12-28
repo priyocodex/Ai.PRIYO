@@ -58,13 +58,13 @@ jobs:
           if [ "$CHANNEL" = "alpha" ]; then
             echo "app_id=$ALPHA_APP_ID" >> "$GITHUB_OUTPUT"
             echo "app_name=$ALPHA_APP_NAME" >> "$GITHUB_OUTPUT"
-            CHANGELOG="> **Alpha is for testing only.** For everyday use, [download the latest stable AntiGem release](https://github.com/${GITHUB_REPOSITORY}/releases/latest).
+            CHANGELOG="> **Alpha is for testing only.** For everyday use, [download the latest stable PRIYO CODEX release](https://github.com/${GITHUB_REPOSITORY}/releases/latest).
           >
-          > This preview can crash or lose data. It installs alongside AntiGem as **$ALPHA_APP_NAME** with a different package ID (\`$ALPHA_APP_ID\`). It keeps separate app data and receives only alpha updates.
+          > This preview can crash or lose data. It installs alongside PRIYO CODEX as **$ALPHA_APP_NAME** with a different package ID (\`$ALPHA_APP_ID\`). It keeps separate app data and receives only alpha updates.
 
           $CHANGELOG"
           elif [ "$CHANNEL" = "beta" ]; then
-            CHANGELOG="This beta installs over the stable app and keeps your data. While running this beta, you must update to continue when AntiGem finds a newer beta or stable release. Wait for the next stable release to switch back without losing data.
+            CHANGELOG="This beta installs over the stable app and keeps your data. While running this beta, you must update to continue when PRIYO CODEX finds a newer beta or stable release. Wait for the next stable release to switch back without losing data.
 
           $CHANGELOG"
           fi
@@ -117,15 +117,15 @@ jobs:
           # All three builds write the same mapping.txt. Save each before starting the next build.
           mapping=app/build/outputs/mapping/release/mapping.txt
           ./scripts/build_all_apks.sh --release "${identity[@]}"
-          zip -j "output/AntiGem-${RELEASE_TAG}-mapping.zip" "$mapping"
+          zip -j "output/PRIYO-CODEX-${RELEASE_TAG}-mapping.zip" "$mapping"
           # Snapshot the standard APK's guide before the other builds reuse the output directory.
           python3 scripts/publish_app_guide.py
 
           ./scripts/build_all_apks.sh --release --chroot "${identity[@]}"
-          zip -j "output/AntiGem-${RELEASE_TAG}-chroot-mapping.zip" "$mapping"
+          zip -j "output/PRIYO-CODEX-${RELEASE_TAG}-chroot-mapping.zip" "$mapping"
 
           ./scripts/build_all_apks.sh --release --x86_64 "${identity[@]}"
-          zip -j "output/AntiGem-${RELEASE_TAG}-x86_64-mapping.zip" "$mapping"
+          zip -j "output/PRIYO-CODEX-${RELEASE_TAG}-x86_64-mapping.zip" "$mapping"
 
       - name: Remove Keystore
         if: always()

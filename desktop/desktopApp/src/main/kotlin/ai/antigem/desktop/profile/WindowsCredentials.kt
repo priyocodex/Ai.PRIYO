@@ -10,7 +10,7 @@ import com.sun.jna.win32.StdCallLibrary
 
 internal class WindowsCredentials : CredentialStore {
     private val api = Native.load("Advapi32", Advapi::class.java)
-    private fun target(key: String) = WString("AntiGem/bridge/$key")
+    private fun target(key: String) = WString("PRIYO CODEX/bridge/$key")
 
     private interface Advapi : StdCallLibrary {
         fun CredReadW(target: WString, type: Int, flags: Int, output: PointerByReference): Boolean

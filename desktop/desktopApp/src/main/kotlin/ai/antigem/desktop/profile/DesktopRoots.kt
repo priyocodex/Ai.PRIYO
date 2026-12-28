@@ -42,12 +42,12 @@ internal class DesktopRoots(
             fun root(name: String, fallback: String) =
                 env[name]?.let { home.fileSystem.getPath(it) }?.takeIf { it.isAbsolute } ?: home.resolve(fallback)
             val data = when (os) {
-                DesktopOS.MAC -> home.resolve("Library/Application Support/AntiGem")
-                DesktopOS.WINDOWS -> root("LOCALAPPDATA", "AppData/Local").resolve("AntiGem")
+                DesktopOS.MAC -> home.resolve("Library/Application Support/PRIYO CODEX")
+                DesktopOS.WINDOWS -> root("LOCALAPPDATA", "AppData/Local").resolve("PRIYO CODEX")
                 DesktopOS.LINUX -> root("XDG_DATA_HOME", ".local/share").resolve("antigem")
             }
             val cache = when (os) {
-                DesktopOS.MAC -> home.resolve("Library/Caches/AntiGem")
+                DesktopOS.MAC -> home.resolve("Library/Caches/PRIYO CODEX")
                 DesktopOS.WINDOWS -> data.resolve("Cache")
                 DesktopOS.LINUX -> root("XDG_CACHE_HOME", ".cache").resolve("antigem")
             }

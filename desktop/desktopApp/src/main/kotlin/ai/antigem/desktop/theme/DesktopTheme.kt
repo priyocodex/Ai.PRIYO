@@ -68,7 +68,7 @@ private object DesktopUiSelectionHost : UiSelectionHost {
 private val DesktopBackHandler = UiBackHandlerDelegate { _, _ -> }
 
 /**
- * Root desktop theme bridging AntiGem's shared Eta theme system, independent app/chat font scaling,
+ * Root desktop theme bridging PRIYO CODEX's shared Eta theme system, independent app/chat font scaling,
  * bundled/custom fonts, RTL layout direction, and platform UI slots.
  */
 @Composable

@@ -157,12 +157,12 @@ class BrowserExtensionManager private constructor() {
         }
     }
 
-    /** Once: plugins left in /sdcard/antiGem/extensions (no longer a plugin folder) must be installed again. */
+    /** Once: plugins left in /sdcard/PRIYO CODEX/extensions (no longer a plugin folder) must be installed again. */
     private fun noteSharedStoragePlugins(context: Context) {
         val prefs = context.getSharedPreferences("browser_extensions", Context.MODE_PRIVATE)
         if (prefs.getBoolean("sdcard_plugins_noted", false)) return
         val left = runCatching {
-            File("/sdcard/antiGem/extensions").listFiles().orEmpty().any { it.isDirectory && File(it, "manifest.json").isFile }
+            File("/sdcard/PRIYO CODEX/extensions").listFiles().orEmpty().any { it.isDirectory && File(it, "manifest.json").isFile }
         }.getOrDefault(false)
         if (left) ai.antigem.ui.components.AppToastHelper.showToast(L.browser.extensionManager.pluginsInSdcardAntigemExtensionsNo,
             ai.antigem.ui.components.ChatToastType.INFO)
@@ -343,7 +343,7 @@ class BrowserExtensionManager private constructor() {
 
     /**
      * The plugin folders: ~/extensions (every install goes there) and the app's built-in plugins. No folder in shared
-     * storage (/sdcard/antiGem/extensions): any app with storage access could put a plugin there.
+     * storage (/sdcard/PRIYO CODEX/extensions): any app with storage access could put a plugin there.
      */
     fun getExtensionsDirectories(context: Context): List<File> {
         val list = mutableListOf<File>()
@@ -552,7 +552,7 @@ class BrowserExtensionManager private constructor() {
     /** Loads a plugin the bridge just placed; if it fails to start, the bridge puts the previous files back. */
     private suspend fun activate(installed: BrowserExtension, previous: BrowserExtension?, shown: RepoPluginDetails? = null): BrowserExtension {
         // every install and update (Settings, a repository, an agent through the developer MCP) says what the plugin
-        // gets and needs the user's OK before it loads: a plugin runs with AntiGem's full access. No: files put back.
+        // gets and needs the user's OK before it loads: a plugin runs with PRIYO CODEX's full access. No: files put back.
         // A repository install the user already approved in the details dialog (same plugin, nothing more) isn't asked twice.
         val ctx = appContext
         if (ctx != null && !approvedInDialog(installed, shown)) {

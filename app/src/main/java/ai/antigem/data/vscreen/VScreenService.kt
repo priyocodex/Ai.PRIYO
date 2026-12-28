@@ -24,8 +24,8 @@ import kotlin.system.exitProcess
  * move tasks between screens. Frames go straight to the app's ImageReader surface; they never pass through here.
  *
  * Nothing of the app exists in this process (no Application, no app singletons), so this stays self-contained. A plain
- * Binder with fixed transactions, no shell commands from the app: only the AntiGem uid that called [TRANSACTION_INIT]
- * first may use it. When AntiGem's process dies, the display is released and this process exits.
+ * Binder with fixed transactions, no shell commands from the app: only the PRIYO CODEX uid that called [TRANSACTION_INIT]
+ * first may use it. When PRIYO CODEX's process dies, the display is released and this process exits.
  */
 class VScreenService() : Binder() {
 
@@ -41,11 +41,11 @@ class VScreenService() : Binder() {
     private var surface: Surface? = null
     private var displayId = -1
     private var wakeLock: android.os.PowerManager.WakeLock? = null
-    /** Set once AntiGem called [TRANSACTION_INIT]. */
+    /** Set once PRIYO CODEX called [TRANSACTION_INIT]. */
     @Volatile internal var initialized = false
         private set
 
-    /** ADB / root mode ([VScreenMain]): only this uid (AntiGem's, given on the command line) may call. */
+    /** ADB / root mode ([VScreenMain]): only this uid (PRIYO CODEX's, given on the command line) may call. */
     internal fun expectOwner(uid: Int) {
         ownerUid = uid
     }
@@ -66,15 +66,15 @@ class VScreenService() : Binder() {
             synchronized(lock) { if (ownerUid == -1) ownerUid = caller }
         }
         if (caller != ownerUid) {
-            reply?.writeException(SecurityException("not AntiGem's caller"))
+            reply?.writeException(SecurityException("not PRIYO CODEX's caller"))
             return true
         }
         try {
             when (code) {
                 TRANSACTION_INIT -> {
                     val token = data.readStrongBinder()
-                    // AntiGem gone: no orphan screen keeps apps running
-                    runCatching { token?.linkToDeath({ Log.i(TAG, "AntiGem died: closing"); runCatching { onMain { release() } }; exitProcess(0) }, 0) }
+                    // PRIYO CODEX gone: no orphan screen keeps apps running
+                    runCatching { token?.linkToDeath({ Log.i(TAG, "PRIYO CODEX died: closing"); runCatching { onMain { release() } }; exitProcess(0) }, 0) }
                     initialized = true
                     reply?.writeNoException()
                     reply?.writeInt(android.os.Process.myUid())
@@ -239,7 +239,7 @@ class VScreenService() : Binder() {
 
     companion object {
         private const val TAG = "VScreenHelper"
-        const val NAME = "AntiGem virtual screen"
+        const val NAME = "PRIYO CODEX virtual screen"
         const val DESCRIPTOR = "ai.antigem.data.vscreen.VScreenService"
         /** Display.FLAG_TRUSTED (hidden), as the display reports it. */
         private const val FLAG_DISPLAY_TRUSTED = 1 shl 7

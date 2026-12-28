@@ -54,7 +54,7 @@ In DSH, *"a shell command is a job the chat owns from its start; a cancelled tur
 ## 5. Killing / Stopping Commands
 ### Already Implemented
 - **Kill a single job (ready to wire, currently unused):**
-  - Control plugin `killJob` (`runtime.go:609-614`): `jobs.kill(jobId, sessionId, "stopped from AntiGem")`.
+  - Control plugin `killJob` (`runtime.go:609-614`): `jobs.kill(jobId, sessionId, "stopped from PRIYO CODEX")`.
   - Bridge: `POST /api/dsh/kill-job {"session_id","job_id"}` (`handlers.go:46, 89-90, 441-455`).
   - Client: `DshBridgeClient.killJob(sessionId, jobId)` (`DshBridgeClient.kt:614-616`).
 - **Cancel turn AND all session jobs (Stop button):**

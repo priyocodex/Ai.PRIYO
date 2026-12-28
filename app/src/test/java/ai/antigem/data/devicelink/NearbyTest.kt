@@ -78,7 +78,7 @@ class NearbyTest {
             buildJsonObject {
                 put("Local", keys.identity())
                 when (input.getValue("Action").jsonPrimitive.content) {
-                    "prepare" -> put("Sign", "AntiGem-Link-TLS-v1.${System.currentTimeMillis()/1000+300}.${"d".repeat(64)}")
+                    "prepare" -> put("Sign", "PRIYO CODEX-Link-TLS-v1.${System.currentTimeMillis()/1000+300}.${"d".repeat(64)}")
                     "listen" -> put("Address", "10.0.0.1:1111")
                     "probe" -> {
                         assertEquals(peer.revision, input.getValue("Revision").jsonPrimitive.content)

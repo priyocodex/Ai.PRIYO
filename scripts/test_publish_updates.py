@@ -43,7 +43,7 @@ class PublishUpdatesTest(unittest.TestCase):
             self.assertTrue(entry["published_at"])
             v = entry["version_name"]
             self.assertEqual(set(entry["assets"]), {
-                f"AntiGem-v{v}.apk", f"AntiGem-v{v}-chroot.apk", f"AntiGem-v{v}-x86_64.apk"
+                f"PRIYO CODEX-v{v}.apk", f"PRIYO CODEX-v{v}-chroot.apk", f"PRIYO CODEX-v{v}-x86_64.apk"
             })
             for asset in entry["assets"].values():
                 self.assertGreater(asset["size"], 0)
@@ -121,7 +121,7 @@ class PublishUpdatesTest(unittest.TestCase):
             for name in updates.FILES:
                 path = root / "app-guide" / "beta" / name
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text("# AntiGem 1.1.0-beta.2 (beta, build 13)\n")
+                path.write_text("# PRIYO CODEX 1.1.0-beta.2 (beta, build 13)\n")
             with patch.object(updates, "ROOT", root), patch("sys.stderr"):
                 gh.return_value = json.dumps(stale)
                 with self.assertRaises(RuntimeError):

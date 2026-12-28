@@ -90,7 +90,7 @@ object MiniAppPackages {
         return PendingInstall(file, MiniAppInstaller.plan(context, MiniAppSigning.verify(file)))
     }
 
-    /** Copies a picked / opened / shared .agapp into AntiGem's cache and verifies it; the plan says what installing would do. */
+    /** Copies a picked / opened / shared .agapp into PRIYO CODEX's cache and verifies it; the plan says what installing would do. */
     suspend fun open(context: Context, uri: Uri): PendingInstall = withContext(Dispatchers.IO) {
         val file = File(cache(context), "pkg-${System.nanoTime()}.agapp")
         try {
@@ -145,7 +145,7 @@ object MiniAppPackages {
         context.startActivity(Intent.createChooser(send, file.name).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     }
 
-    /** Shares a package so the other phone's AntiGem opens it in its installer (WhatsApp, Telegram, email, Drive, Nearby Share…). */
+    /** Shares a package so the other phone's PRIYO CODEX opens it in its installer (WhatsApp, Telegram, email, Drive, Nearby Share…). */
     fun sharePackage(context: Context, file: File) = share(context, file, MiniAppSigning.MIME)
 }
 
@@ -354,7 +354,7 @@ private fun BackupKeyDialog(afterCreate: Boolean, onResult: (String?) -> Unit) {
 }
 
 /**
- * The developer key: create it, back it up (password-protected .agkey in Download/AntiGem + share sheet, for a new
+ * The developer key: create it, back it up (password-protected .agkey in Download/PRIYO CODEX + share sheet, for a new
  * phone, after reinstalling, or agapp.mjs on a PC), import one. Losing it means the apps signed with it can never be
  * updated (as with an Android keystore). [startWith] "backup" opens straight at the backup (the developer MCP).
  */

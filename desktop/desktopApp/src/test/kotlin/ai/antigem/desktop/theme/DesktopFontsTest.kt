@@ -120,7 +120,7 @@ class DesktopFontsTest {
 
         compose.setContent {
             val measurer = rememberTextMeasurer()
-            latinWidth = measurer.measure("Hello AntiGem", TextStyle(fontFamily = FontFamily.Default, fontSize = 16.sp)).size.width
+            latinWidth = measurer.measure("Hello PRIYO CODEX", TextStyle(fontFamily = FontFamily.Default, fontSize = 16.sp)).size.width
             cjkWidth = measurer.measure("日本語テスト 中文测试", TextStyle(fontFamily = FontFamily.Default, fontSize = 16.sp)).size.width
             arabicWidth = measurer.measure("مرحبا بالعالم", TextStyle(fontFamily = FontFamily.Default, fontSize = 16.sp)).size.width
             emojiWidth = measurer.measure("🚀 ✅ 🎨", TextStyle(fontFamily = FontFamily.Default, fontSize = 16.sp)).size.width

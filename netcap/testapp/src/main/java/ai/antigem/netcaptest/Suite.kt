@@ -47,7 +47,7 @@ data class Result(val name: String, val ok: Boolean, val ms: Long, val detail: S
 /**
  * The traffic the Network Interceptor must handle, against netcap-testserver on [server] (and a few public hosts):
  * HTTP/1.1, HTTP/2, h2c, gzip, big bodies, streams, WebSocket, gRPC trailers, bursts, a steady request rate, raw
- * TCP and UDP, DNS, the QUIC refusal, IPv6, and a client that refuses the AntiGem certificate.
+ * TCP and UDP, DNS, the QUIC refusal, IPv6, and a client that refuses the PRIYO CODEX certificate.
  */
 class Suite(private val server: String, private val rps: Int, private val seconds: Int) {
     private val https = "https://$server:18443"
@@ -346,7 +346,7 @@ class Suite(private val server: String, private val rps: Int, private val second
         Triple(fails.get() == 0, "$total requests at $rps/s: ${fails.get()} failed, p50 ${p50} ms, p95 ${p95} ms, max ${sorted.lastOrNull()} ms", why)
     }
 
-    /** A client that does not trust the AntiGem certificate (like an app with its own trust): the first try must fail,
+    /** A client that does not trust the PRIYO CODEX certificate (like an app with its own trust): the first try must fail,
      *  later ones pass through without decryption and work. */
     private fun untrusted(): Triple<Boolean, String, String> {
         val system = KeyStore.getInstance("AndroidCAStore").apply { load(null) }
@@ -354,7 +354,7 @@ class Suite(private val server: String, private val rps: Int, private val second
         var skipped = 0
         for (alias in system.aliases()) {
             val c = system.getCertificate(alias) as X509Certificate
-            if (c.subjectX500Principal.name.contains("AntiGem")) { skipped++; continue }
+            if (c.subjectX500Principal.name.contains("PRIYO CODEX")) { skipped++; continue }
             own.setCertificateEntry(alias, c)
         }
         val tmf = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm()).apply { init(own) }
@@ -367,6 +367,6 @@ class Suite(private val server: String, private val rps: Int, private val second
         val firstFailed = first.exceptionOrNull() is SSLException
         // fresh: the first try fails, the next passes through; already known: both pass through
         val ok = (firstFailed || first.getOrNull() == 200) && second.getOrNull() == 200
-        return Triple(ok, "AntiGem CA left out: $skipped; first: ${first.exceptionOrNull()?.javaClass?.simpleName ?: first.getOrNull()}, second: ${second.getOrNull() ?: second.exceptionOrNull()?.message}", "")
+        return Triple(ok, "PRIYO CODEX CA left out: $skipped; first: ${first.exceptionOrNull()?.javaClass?.simpleName ?: first.getOrNull()}, second: ${second.getOrNull() ?: second.exceptionOrNull()?.message}", "")
     }
 }

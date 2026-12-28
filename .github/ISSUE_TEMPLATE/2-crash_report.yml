@@ -14,9 +14,9 @@ body:
     attributes:
       label: Before you start
       options:
-        - label: I read the [issue guide](https://github.com/antigem/antigem/blob/main/ISSUE_GUIDE.md). I understand that missing app versions cause immediate closure and I have 7 days to reply to a request for details.
+        - label: I read the [issue guide](https://github.com/priyocodex/Ai.PRIYO/blob/main/ISSUE_GUIDE.md). I understand that missing app versions cause immediate closure and I have 7 days to reply to a request for details.
           required: true
-        - label: I searched the [existing issues](https://github.com/antigem/antigem/issues?q=is%3Aissue+crash) for this crash.
+        - label: I searched the [existing issues](https://github.com/priyocodex/Ai.PRIYO/issues?q=is%3Aissue+crash) for this crash.
           required: true
 
   - type: input

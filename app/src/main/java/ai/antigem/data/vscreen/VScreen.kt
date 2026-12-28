@@ -110,7 +110,7 @@ object VScreen {
 
     @Volatile private var helper: IBinder? = null
     @Volatile private var helperViaShizukuUserService = false
-    /** Linked to death by the helper: when AntiGem dies, the helper releases the display and exits. */
+    /** Linked to death by the helper: when PRIYO CODEX dies, the helper releases the display and exits. */
     private val appToken = Binder()
     @Volatile private var pending: Pair<String, CompletableDeferred<IBinder>>? = null
     private var idleJob: Job? = null
@@ -546,7 +546,7 @@ object VScreen {
         return moveTask(task.taskId, id)
     }
 
-    /** Apps of AntiGem itself never go onto the virtual screen. */
+    /** Apps of PRIYO CODEX itself never go onto the virtual screen. */
     fun isOwnPackage(pkg: String?): Boolean = pkg != null && (
         pkg.startsWith("ai.priyo") || pkg.startsWith("ai.antidev") || pkg.startsWith("ai.antialp") ||
             (::appContext.isInitialized && pkg.startsWith(appContext.packageName))

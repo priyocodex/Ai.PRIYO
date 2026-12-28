@@ -10,16 +10,16 @@ body:
         You must have personally used the requested behavior in an app or tool for **more than three months**.
         The only exception is a simple change that helps many people. Explain why below so maintainers can decide.
         If something doesn’t work as expected, use the matching bug report form.
-        [New feature and integration requests are paused](https://github.com/antigem/antigem/blob/main/ISSUE_GUIDE.md#feature-requests-are-paused).
+        [New feature and integration requests are paused](https://github.com/priyocodex/Ai.PRIYO/blob/main/ISSUE_GUIDE.md#feature-requests-are-paused).
 
   - type: checkboxes
     id: checks
     attributes:
       label: Before you start
       options:
-        - label: I read the [issue guide](https://github.com/antigem/antigem/blob/main/ISSUE_GUIDE.md). I understand that missing app versions cause immediate closure and I have 7 days to reply to a request for details.
+        - label: I read the [issue guide](https://github.com/priyocodex/Ai.PRIYO/blob/main/ISSUE_GUIDE.md). I understand that missing app versions cause immediate closure and I have 7 days to reply to a request for details.
           required: true
-        - label: I searched the [existing issues](https://github.com/antigem/antigem/issues?q=is%3Aissue) and this has not been asked yet.
+        - label: I searched the [existing issues](https://github.com/priyocodex/Ai.PRIYO/issues?q=is%3Aissue) and this has not been asked yet.
           required: true
         - label: I use this feature of AntiGem myself, regularly.
           required: true

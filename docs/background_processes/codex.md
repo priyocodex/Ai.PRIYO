@@ -35,7 +35,7 @@ The following evidence describes the code before command tracking was added. Fil
 - **Shadow transcripts:** Inactive/non-selected threads keep a `CodexTranscript` in `shadows` while active (`CodexChatBackend.kt:2298-2305`).
 
 ## 3. Background Command Detection
-- **None implemented in AntiGem.** Zero occurrences of `command/exec`, `write_stdin`, `unified_exec`, `terminalInteraction`, `processId`, or `pty` exist in `app/src/main/java/ai/antigem/data/agent/codex/` or `agy_ide_bridge/pkg/codex/`.
+- **None implemented in PRIYO CODEX.** Zero occurrences of `command/exec`, `write_stdin`, `unified_exec`, `terminalInteraction`, `processId`, or `pty` exist in `app/src/main/java/ai/antigem/data/agent/codex/` or `agy_ide_bridge/pkg/codex/`.
 - `thread/shellCommand` appears only in `needsSubscription` (`manager.go:75`), meaning the bridge would auto-subscribe if called, but nothing calls it.
 - **No process-listing endpoint** exists on the bridge (the idle `reaper` at `manager.go:845-895` only checks `thread.status.type == "active"` via `thread/read`).
 
@@ -56,4 +56,4 @@ The following evidence describes the code before command tracking was added. Fil
 
 ### Gaps
 - **No per-command / background process kill** exists in `CodexBridgeClient`, `CodexChatBackend`, or `agy_ide_bridge/pkg/codex`.
-- Note: Because `codex app-server` is an external binary not vendored in this repo, any Codex-native RPCs beyond what AntiGem calls (e.g. `command/exec/terminate`, `write_stdin`) are unverified until checked against the installed binary's schema.
+- Note: Because `codex app-server` is an external binary not vendored in this repo, any Codex-native RPCs beyond what PRIYO CODEX calls (e.g. `command/exec/terminate`, `write_stdin`) are unverified until checked against the installed binary's schema.

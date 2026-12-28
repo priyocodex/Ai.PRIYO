@@ -1,5 +1,5 @@
 # Builds the AntiGem website (its own repository, santoshkurmi/antigem_website) and publishes it to this repository's
-# GitHub Pages: https://santoshkurmi.github.io/antigem/
+# GitHub Pages: https://github.com/priyocodex/Ai.PRIYO
 #
 # The website's source is not in this repository: this workflow checks it out, builds it and deploys the result.
 # Runs when you press "Run workflow" (Actions → Website → Run workflow), after pushing changes to the website.
@@ -21,13 +21,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Disabled: original developer website repository is not part of PRIYO CODEX.
+    if: false
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the website
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          repository: santoshkurmi/antigem_website
+          repository: priyocodex/Ai.PRIYO
           ref: main
           path: website
 
@@ -52,7 +54,7 @@ jobs:
         working-directory: website
         env:
           SITE_BASE: /antigem/
-          VITE_SITE_URL: https://santoshkurmi.github.io/antigem
+          VITE_SITE_URL: https://github.com/priyocodex/Ai.PRIYO
         run: pnpm build
 
       - name: Configure Pages

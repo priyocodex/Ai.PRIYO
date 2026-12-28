@@ -43,7 +43,7 @@ object MiniAppSigning {
     const val DIGEST = "META-INF/AGAPP.json"
     const val CERT = "META-INF/AGAPP.CERT.json"
     const val SIG = "META-INF/AGAPP.SIG"
-    /** The type .agapp files are shared and opened with (AntiGem's file provider reports it for *.agapp). */
+    /** The type .agapp files are shared and opened with (PRIYO CODEX's file provider reports it for *.agapp). */
     const val MIME = "application/vnd.antigem.agapp"
 
     /** A zip with a signed file list: what to treat as a package before verifying it. */
@@ -273,9 +273,9 @@ object MiniAppSigning {
 }
 
 /**
- * Backups of the developer key. The key itself lives in AntiGem's private storage, which is wiped when AntiGem is
+ * Backups of the developer key. The key itself lives in PRIYO CODEX's private storage, which is wiped when PRIYO CODEX is
  * uninstalled or its data is cleared: without a backup every app signed with it could never be updated again. A backup
- * is the password-protected .agkey, saved to the phone's public Download/AntiGem folder (it outlives AntiGem) and offered
+ * is the password-protected .agkey, saved to the phone's public Download/AntiGem folder (it outlives PRIYO CODEX) and offered
  * to the share sheet (Drive, email…). The password is typed only on the phone.
  */
 object MiniAppKeyBackup {
@@ -310,7 +310,7 @@ object MiniAppKeyBackup {
             val values = android.content.ContentValues().apply {
                 put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, name)
                 put(android.provider.MediaStore.MediaColumns.MIME_TYPE, "application/octet-stream")
-                put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, "${android.os.Environment.DIRECTORY_DOWNLOADS}/AntiGem")
+                put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, "${android.os.Environment.DIRECTORY_DOWNLOADS}/PRIYO CODEX")
                 put(android.provider.MediaStore.MediaColumns.IS_PENDING, 1)
             }
             val r = context.contentResolver
@@ -323,7 +323,7 @@ object MiniAppKeyBackup {
             val real = r.query(uri, arrayOf(android.provider.MediaStore.MediaColumns.DISPLAY_NAME), null, null, null)?.use { c -> if (c.moveToFirst()) c.getString(0) else null } ?: name
             "Download/AntiGem/$real"
         } else {
-            val dir = File(android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS), "AntiGem").also { it.mkdirs() }
+            val dir = File(android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS), "PRIYO CODEX").also { it.mkdirs() }
             var f = File(dir, name); var n = 1
             while (f.exists()) f = File(dir, name.removeSuffix(".agkey") + " (${n++}).agkey")
             f.writeBytes(bytes)

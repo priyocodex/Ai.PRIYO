@@ -160,7 +160,7 @@ internal fun TermuxApiPage(terminal: TerminalSettingsState, open: (SettingsSecti
             Text(installationStatus(available?.app))
             Hint(L.settings.shell.apiPermissions(api))
             if (available?.app == false) SearchableSetting(SettingsSection.TERMUX_API, L.settings.dialog.getTheApp) {
-                DownloadLink(L.settings.dialog.getTheApp, "https://github.com/antigem/termux-api/releases")
+                DownloadLink(L.settings.dialog.getTheApp, "https://github.com/priyocodex/Ai.PRIYO/releases")
             }
         }
     }

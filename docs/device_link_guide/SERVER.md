@@ -24,7 +24,7 @@ Example [systemd service](https://man7.org/linux/man-pages/man5/systemd.service.
 
 ```ini
 [Unit]
-Description=AntiGem Device Link
+Description=PRIYO CODEX Device Link
 After=network-online.target
 Wants=network-online.target
 StartLimitIntervalSec=120

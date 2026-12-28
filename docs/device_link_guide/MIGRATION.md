@@ -2,7 +2,7 @@
 
 [Guide](README.md) · [DL29](DL29.md) · [Standalone server](SERVER.md)
 
-**Release decision** — the new AntiGem release requires the integrated Device Link protocol for app-to-app and app-to-server connections. Retire the VS Code extension connectivity path and old transport rather than maintaining two permanent systems. Do not delete the VS Code project, uninstall user software or publish a retirement announcement as part of the migration code change. The browser extension is a distinct product dependency and continues to operate independently.
+**Release decision** — the new PRIYO CODEX release requires the integrated Device Link protocol for app-to-app and app-to-server connections. Retire the VS Code extension connectivity path and old transport rather than maintaining two permanent systems. Do not delete the VS Code project, uninstall user software or publish a retirement announcement as part of the migration code change. The browser extension is a distinct product dependency and continues to operate independently.
 
 ## Responsibility map
 

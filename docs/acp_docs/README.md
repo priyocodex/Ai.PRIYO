@@ -1,22 +1,22 @@
-# Universal ACP support in AntiGem
+# Universal ACP support in PRIYO CODEX
 
 Discussion draft · 25 December 2026
 
-Users should be able to add a coding agent to AntiGem themselves, select it in the usual agent picker and work in the current project. When a new agent uses features AntiGem already understands, users should be able to use it without waiting for an app release.
+Users should be able to add a coding agent to PRIYO CODEX themselves, select it in the usual agent picker and work in the current project. When a new agent uses features PRIYO CODEX already understands, users should be able to use it without waiting for an app release.
 
 ## What 100% compatibility would mean
 
-The proposed target is **every required and optional client feature in a named stable version of the Agent Client Protocol (ACP)**. That includes requests AntiGem sends, requests it answers, notifications, errors and the controls users need to operate each feature. This is a goal. We have not implemented or verified it.
+The proposed target is **every required and optional client feature in a named stable version of the Agent Client Protocol (ACP)**. That includes requests PRIYO CODEX sends, requests it answers, notifications, errors and the controls users need to operate each feature. This is a goal. We have not implemented or verified it.
 
 There are three separate questions for any feature.
 
 1. Does the negotiated ACP version define it?
 2. Does this agent or its adapter expose it for this session?
-3. Can AntiGem provide it on the selected host with the permissions granted?
+3. Can PRIYO CODEX provide it on the selected host with the permissions granted?
 
-For example, AntiGem can keep a readable transcript even if an agent cannot reload a session. In that case, opening the transcript should not imply that the agent can continue with its original context. A compatibility view should explain whether the limitation comes from the agent, AntiGem, the host or a permission decision.
+For example, PRIYO CODEX can keep a readable transcript even if an agent cannot reload a session. In that case, opening the transcript should not imply that the agent can continue with its original context. A compatibility view should explain whether the limitation comes from the agent, PRIYO CODEX, the host or a permission decision.
 
-ACP connects AntiGem to the agent. The Model Context Protocol (MCP) connects agents to tools and services. AntiGem could pass selected MCP servers to an ACP session where supported. Adding an agent should never implicitly share every configured server or credential with it.
+ACP connects PRIYO CODEX to the agent. The Model Context Protocol (MCP) connects agents to tools and services. PRIYO CODEX could pass selected MCP servers to an ACP session where supported. Adding an agent should never implicitly share every configured server or credential with it.
 
 ## How adding an agent could work
 
@@ -34,7 +34,7 @@ This is a summary for discussion. The versioned schema and protocol rules would 
 | Area | Expected behavior |
 | --- | --- |
 | Connection and authentication | Negotiate versions and capabilities, handle supported sign-in and sign-out flows, explain failures and recover from disconnection. |
-| Sessions | Create, list, load or resume, replay history, rename, close and delete sessions where supported. Preserve the link between the AntiGem conversation, host, profile and agent session. |
+| Sessions | Create, list, load or resume, replay history, rename, close and delete sessions where supported. Preserve the link between the PRIYO CODEX conversation, host, profile and agent session. |
 | Chat | Send supported text, images, audio and resource references. Stream responses and any reasoning the agent shares. Handle cancellation, completion, errors and usage updates. |
 | Agent activity | Show plans, tool progress, results, diffs, terminal output and subagent activity when reported. |
 | User interaction | Present permission choices and structured questions, return the user's decision and handle cancelled or expired requests. |
@@ -44,11 +44,11 @@ This is a summary for discussion. The versioned schema and protocol rules would 
 
 ## Avoiding one-off integrations
 
-**Build controls from what the agent advertises.** For example, an agent might add a “Thinking style” selector with Creative, Balanced and Precise options. If it uses a supported ACP selector type, AntiGem can show its label, current value and choices, send the selected ID back and apply the updated options. No agent-specific code is needed. The same principle applies when an agent adds a slash command.
+**Build controls from what the agent advertises.** For example, an agent might add a “Thinking style” selector with Creative, Balanced and Precise options. If it uses a supported ACP selector type, PRIYO CODEX can show its label, current value and choices, send the selected ID back and apply the updated options. No agent-specific code is needed. The same principle applies when an agent adds a slash command.
 
-| Where a feature is exposed | How AntiGem should handle it |
+| Where a feature is exposed | How PRIYO CODEX should handle it |
 | --- | --- |
-| Standard ACP method or event | Implement it once for all compatible agents. Treat missing client support as an AntiGem gap. |
+| Standard ACP method or event | Implement it once for all compatible agents. Treat missing client support as an PRIYO CODEX gap. |
 | New option or command using a known format | Discover it from the session and update the UI automatically. |
 | Launch flag, environment variable or config file | Let the user configure it in a profile. For example, [Copilot CLI](https://docs.github.com/en/copilot/reference/copilot-cli-reference/acp-server) documents launch settings for tool filtering and reasoning effort. |
 | Custom method or metadata | Handle unknown extensions according to ACP. A future extension mechanism could add explicit mappings and permission checks. A method name alone cannot tell us how to use it safely. |
@@ -60,7 +60,7 @@ See [session configuration](https://agentclientprotocol.com/protocol/v1/session-
 
 The [registry snapshot](https://cdn.agentclientprotocol.com/registry/v1/latest/registry.json) reviewed on 25 December 2026 contained 46 entries, including a legacy OpenCode ID and a legacy Kimi CLI entry. The count changes over time. The [manual agent directory](https://agentclientprotocol.com/get-started/agents) also lists agents outside the registry.
 
-Examples worth evaluating include Cursor, GitHub Copilot CLI, Gemini CLI, Kiro, Kilo Code, Qwen Code, Kimi Code, Grok Build, Mistral Vibe and Factory Droid. Pi, Codex and Claude Agent SDK illustrate the adapter route. An adapter can expose a different feature set from the original CLI. These are candidates for evaluation, not tested AntiGem integrations.
+Examples worth evaluating include Cursor, GitHub Copilot CLI, Gemini CLI, Kiro, Kilo Code, Qwen Code, Kimi Code, Grok Build, Mistral Vibe and Factory Droid. Pi, Codex and Claude Agent SDK illustrate the adapter route. An adapter can expose a different feature set from the original CLI. These are candidates for evaluation, not tested PRIYO CODEX integrations.
 
 ## Decisions for the next discussion
 

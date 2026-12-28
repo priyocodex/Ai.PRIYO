@@ -38,8 +38,9 @@ internal enum class AnalyticsMode {
 
 /** The displaying app owns consent, irrespective of agent, profile and connection mode. */
 internal object AndroidAnalytics {
-    const val ORIGIN = "https://antigem-analytics.xantosh121.workers.dev"
-    const val SOURCE = "https://github.com/antigem/analytics/blob/main/docs/protocol.md"
+    // PRIYO CODEX does not use the original developer's analytics service.
+    const val ORIGIN = ""
+    const val SOURCE = "https://github.com/priyocodex/Ai.PRIYO"
     private var cachedMode: AnalyticsMode? = null
 
     fun available(context: Context) = mode(context) != AnalyticsMode.HIDDEN

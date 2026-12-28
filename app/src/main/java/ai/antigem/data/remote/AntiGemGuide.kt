@@ -116,7 +116,7 @@ internal object AntiGemGuide {
             null
         }
         if (path != null && host == activeHost()) {
-            "Use the AntiGem app guide for this request. Read `$path` first (expand ~ to your home directory). " +
+            "Use the PRIYO CODEX app guide for this request. Read `$path` first (expand ~ to your home directory). " +
                 "Search its references for relevant labels and steps. If the file is inaccessible, use the excerpts below.\n" +
                 excerpts(docs, question, 950)
         } else excerpts(docs, question, 4600)
@@ -129,7 +129,7 @@ internal object AntiGemGuide {
         UNAVAILABLE
     }
 
-    private const val UNAVAILABLE = "The AntiGem guide is unavailable. Explain what you know and flag any uncertain steps."
+    private const val UNAVAILABLE = "The PRIYO CODEX guide is unavailable. Explain what you know and flag any uncertain steps."
     private val words = Regex("""[\p{L}\p{N}]+""")
     private val common = setOf("the", "for", "can", "how", "what", "where", "antigem", "settings", "change",
         "with", "from", "this", "and", "any", "app", "do", "to", "in", "is", "my", "an", "on", "of", "it", "me")
@@ -157,7 +157,7 @@ internal object AntiGemGuide {
             }
         }
         return buildString {
-            appendLine("Answer about AntiGem in the user's language. These excerpts describe available features. Current values are unknown. If unsure, suggest Settings search.")
+            appendLine("Answer about PRIYO CODEX in the user's language. These excerpts describe available features. Current values are unknown. If unsure, suggest Settings search.")
             if (question.isBlank()) appendLine("Offer a short tour and ask what the user wants to do.")
             val selected = hits.sortedByDescending { it.first }.map { it.second }.ifEmpty {
                 docs.getValue("references/app.md").lineSequence().filter { it.startsWith("## ") }

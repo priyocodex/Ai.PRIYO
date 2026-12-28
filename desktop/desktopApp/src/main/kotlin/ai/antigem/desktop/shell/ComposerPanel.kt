@@ -1,5 +1,5 @@
 // Compared with Mangi-11/Eta 0fbbd4b AgentChatInputBar.kt, AgentChatFileAttachments.kt
-// and AgentChatQueueStrip.kt (GPL-3.0). AntiGem keeps its taller editor and separate Stop.
+// and AgentChatQueueStrip.kt (GPL-3.0). PRIYO CODEX keeps its taller editor and separate Stop.
 package ai.antigem.desktop.shell
 
 import ai.antigem.data.agent.PromptText

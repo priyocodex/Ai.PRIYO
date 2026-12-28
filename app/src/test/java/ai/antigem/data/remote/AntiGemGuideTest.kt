@@ -17,11 +17,11 @@ class AntiGemGuideTest {
             ## Settings → Agents → Codex → Permissions
             - Permission mode (search terms: sandbox ask auto)
         """.trimIndent(),
-        "SKILL.md" to "# AntiGem"
+        "SKILL.md" to "# PRIYO CODEX"
     )
 
     @Test fun onlyALeadingCommandLoadsTheGuideAndPreservesTheDraft() {
-        val typed = "  /AntiGem How do I use /compact?\nKeep \"this\" & <that>."
+        val typed = "  /PRIYO CODEX How do I use /compact?\nKeep \"this\" & <that>."
         assertEquals("How do I use /compact?\nKeep \"this\" & <that>.", AntiGemGuide.question(typed))
         val outgoing = PromptExpansion.withGuide(typed, "Read ~/guide/SKILL.md")
         assertTrue(outgoing.contains("Read ~/guide/SKILL.md"))

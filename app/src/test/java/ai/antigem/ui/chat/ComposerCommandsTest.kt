@@ -8,12 +8,12 @@ import org.junit.Test
 
 class ComposerCommandsTest {
     @Test fun guideOutranksCommandsThatMentionAntiGem() {
-        val plugin = SlashCommandItem("plu", "/plu:", "Use a custom AntiGem plugin", "plugin")
+        val plugin = SlashCommandItem("plu", "/plu:", "Use a custom PRIYO CODEX plugin", "plugin")
         val guide = SlashCommandItem("antigem", "/antigem", "Ask about the app")
         val other = SlashCommandItem("help", "/help", "Show available commands", "command")
         val items = listOf(plugin, other, guide)
         assertEquals(items, slashMatches(items, ""))
-        assertEquals(listOf(guide, plugin), slashMatches(items, "AntiGem"))
+        assertEquals(listOf(guide, plugin), slashMatches(items, "PRIYO CODEX"))
         assertEquals(listOf(guide, plugin), slashMatches(items, "anti"))
         assertTrue(slashMatches(items, "unrelated").isEmpty())
     }

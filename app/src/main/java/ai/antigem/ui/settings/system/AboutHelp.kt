@@ -155,6 +155,8 @@ internal fun AppInformation() {
                         fontSize = 12.5.sp, lineHeight = 17.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
+            Text(stringResource(R.string.license_attribution),
+                fontSize = 12.sp, lineHeight = 16.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
             HorizontalDivider(color = MaterialTheme.colorScheme.onSurface.copy(alpha = .2f), thickness = .5.dp)
             Text(details.buildPackageInformation, Modifier.searchableSetting(SettingsSection.ABOUT,
                 L.settings.dialog.buildPackageInformation, keywords = "version application id architecture variant"),
@@ -206,9 +208,9 @@ internal fun AppInformation() {
             Column {
                 SettingsGroupLabel(details.resourcesRepository)
                 SettingsRowGroup(listOf(
-                    link(details.discordCommunity, stringResource(R.string.discord_invite_url), Icons.Outlined.Forum),
-                    link(details.githubRepository, "https://github.com/antigem/antigem", Icons.Outlined.Code),
-                    link(details.releaseChangelogs, "https://github.com/antigem/antigem/releases", Icons.Outlined.History)
+                    link(details.telegramCommunity, stringResource(R.string.telegram_url), Icons.Outlined.Forum),
+                    link(details.githubRepository, "https://github.com/priyocodex/Ai.PRIYO", Icons.Outlined.Code),
+                    link(details.releaseChangelogs, "https://github.com/priyocodex/Ai.PRIYO/releases", Icons.Outlined.History)
                 ))
             }
         }

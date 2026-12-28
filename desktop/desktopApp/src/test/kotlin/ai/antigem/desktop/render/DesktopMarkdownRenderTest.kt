@@ -459,7 +459,7 @@ class DesktopMarkdownRenderTest {
     fun bareHttpAutolinkDoesNotConsumeCjkPunctuationOrAdjacentMarkdown() {
         val openedUrls = mutableListOf<String>()
         val rich = buildDesktopRichText(
-            text = "- **新 PR**：https://github.com/antigem/antigem_languages/pull/113（*Update Chinese (Simplified) (zh-Hans) for v3.0.0-beta.2*）",
+            text = "- **新 PR**：https://github.com/priyocodex/Ai.PRIYO_languages/pull/113（*Update Chinese (Simplified) (zh-Hans) for v3.0.0-beta.2*）",
             isDark = false,
             strikethrough = false,
             primaryColor = Color.Blue,
@@ -471,7 +471,7 @@ class DesktopMarkdownRenderTest {
 
         val text = rich.annotated.text
         assertEquals(
-            "- 新 PR：https://github.com/antigem/antigem_languages/pull/113（Update Chinese (Simplified) (zh-Hans) for v3.0.0-beta.2）",
+            "- 新 PR：https://github.com/priyocodex/Ai.PRIYO_languages/pull/113（Update Chinese (Simplified) (zh-Hans) for v3.0.0-beta.2）",
             text,
         )
 
@@ -479,11 +479,11 @@ class DesktopMarkdownRenderTest {
         assertEquals(1, links.size)
         val linkRange = links.single()
         assertEquals(
-            "https://github.com/antigem/antigem_languages/pull/113",
+            "https://github.com/priyocodex/Ai.PRIYO_languages/pull/113",
             text.substring(linkRange.start, linkRange.end),
         )
         linkRange.item.linkInteractionListener?.onClick(linkRange.item)
-        assertEquals(listOf("https://github.com/antigem/antigem_languages/pull/113"), openedUrls)
+        assertEquals(listOf("https://github.com/priyocodex/Ai.PRIYO_languages/pull/113"), openedUrls)
 
         assertTrue(
             rich.annotated.spanStyles.any {

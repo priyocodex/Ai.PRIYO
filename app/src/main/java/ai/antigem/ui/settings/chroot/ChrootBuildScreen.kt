@@ -54,7 +54,7 @@ internal sealed class ChrootBuildStep {
     object Idle : ChrootBuildStep()
     object Looking : ChrootBuildStep()
     data class Downloading(val progress: Float, val done: Long, val total: Long) : ChrootBuildStep()
-    /** Downloaded; [opened] is false when Android first asked to allow installing apps from AntiGem. */
+    /** Downloaded; [opened] is false when Android first asked to allow installing apps from PRIYO CODEX. */
     data class Downloaded(val file: File, val opened: Boolean) : ChrootBuildStep()
     data class Failed(val message: String) : ChrootBuildStep()
 }
@@ -64,11 +64,11 @@ internal class ChrootBuildDownload : androidx.lifecycle.ViewModel() {
     var pending by mutableStateOf<File?>(null)
 }
 
-private const val RELEASES_PAGE = "https://github.com/antigem/antigem/releases/latest"
+private const val RELEASES_PAGE = "https://github.com/priyocodex/Ai.PRIYO/releases/latest"
 
 /**
  * The normal build has no Linux bridge, which the Ubuntu chroot runs: instead of the chroot setup, this page downloads
- * the chroot build (AntiGem-v<version>-chroot.apk) and opens Android's installer for it. Same app and signing key, so
+ * the chroot build (PRIYO CODEX-v<version>-chroot.apk) and opens Android's installer for it. Same app and signing key, so
  * it installs over this one and keeps everything; its updates are chroot builds too.
  */
 @Composable

@@ -7,7 +7,7 @@ import android.content.SharedPreferences
 import android.net.Uri
 
 /**
- * Where donations go (Settings → Donate), and when the one-time "Is AntiGem being good to you?" ask may show.
+ * Where donations go (Settings → Donate), and when the one-time "Is PRIYO CODEX being good to you?" ask may show.
  *
  * The ask comes after an agent reply finishes, never at start-up: not before [WAIT_MS] after the app first got here
  * (a fresh install and an update alike) and not before replies finished on [MIN_DAYS_USED] different days. "Maybe
@@ -19,20 +19,18 @@ object Donate {
      * Turn on once the donate page (buymemomo.com/antigem) is verified and public. While off, release builds show no
      * Donate row or page in Settings and never ask; debug builds always have it, to try it out.
      */
-    private const val LINK_VERIFIED = true
+    private const val LINK_VERIFIED = false
 
-    /** Whether the Donate page and the ask exist in this build. */
-    val enabled: Boolean = LINK_VERIFIED || ai.antigem.BuildConfig.DEBUG
+    /** Whether the Donate page and the ask exist in this build. Donations removed for PRIYO CODEX. */
+    val enabled: Boolean = false
 
     class Link(val emoji: String, val name: () -> String, val note: String, val url: String)
 
     /** Every way to donate, in the order the Donate page shows them; the first is also the ask's button. */
-    val links: List<Link> = listOf(
-        Link("🥟", { L.donate.page.buyMeAMomo }, "buymemomo.com/antigem", "https://buymemomo.com/antigem"),
-    )
+    val links: List<Link> = emptyList()
 
-    const val CONTRIBUTORS_URL = "https://github.com/antigem/antigem/graphs/contributors"
-    const val ISSUES_URL = "https://github.com/antigem/antigem/issues/new"
+    const val CONTRIBUTORS_URL = "https://t.me/PRIYO_CODEX"
+    const val ISSUES_URL = "https://github.com/priyocodex/Ai.PRIYO/issues/new"
 
     private const val FILE = "donate_ask"
     private const val K_START = "start"

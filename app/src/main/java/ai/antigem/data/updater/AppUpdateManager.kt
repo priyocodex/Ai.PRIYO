@@ -160,7 +160,7 @@ class AppUpdateManager(private val context: Context) {
                 return@withContext Result.failure(Exception(it))
             }
             val request = Request.Builder().url(apk.url)
-                .header("User-Agent", "antiGem-Updater/${BuildConfig.VERSION_NAME}")
+                .header("User-Agent", "PRIYO CODEX-Updater/${BuildConfig.VERSION_NAME}")
                 .build()
             val file = httpClient.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) throw Exception("Download failed: HTTP ${response.code}")

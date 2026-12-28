@@ -53,7 +53,7 @@ class ComposerOverlayTest {
     }
 
     @Test fun exactSkillAppearsAboveDescriptionMatchesEvenWhenItLoadsLate() {
-        val commands = List(12) { SlashCommandItem("cmd$it", "/cmd$it", "Use AntiGem", "command") }
+        val commands = List(12) { SlashCommandItem("cmd$it", "/cmd$it", "Use PRIYO CODEX", "command") }
         val skill = SlashCommandItem("antigem", "/antigem", "Ask about the app")
         var items by mutableStateOf(commands)
         var picked: SlashCommandItem? = null

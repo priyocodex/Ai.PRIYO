@@ -18,7 +18,7 @@ Receiving while the app is closed depends on enabled availability. An offline tr
 
 | Starting action | Expected experience | Failure or privacy path |
 |---|---|---|
-| Share gallery items to laptop | System share → AntiGem → paired laptop → preview and send. Receive into the selected inbox with reveal and recent transfers | Distinguish waiting for consent from an offline device. Never resend successfully delivered items on multi-recipient retry |
+| Share gallery items to laptop | System share → PRIYO CODEX → paired laptop → preview and send. Receive into the selected inbox with reveal and recent transfers | Distinguish waiting for consent from an offline device. Never resend successfully delivered items on multi-recipient retry |
 | Send folder to phone | Native share action or drop onto device. Show aggregate size and progress, resume after Wi-Fi loss | Show individual conflicts, insufficient space and expired grant. Never overwrite blindly |
 | Continue writing code | Send a snippet or explicit clipboard offer, paste as text or pin locally | Never execute pasted commands. Provide explicit action when Android background clipboard access is unavailable |
 | Move a chat | Continue from another device opens the host's current thread and restores allowed context | Active request remains with original host. Resolve newer draft or approval conflicts visibly |

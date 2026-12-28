@@ -15,7 +15,7 @@ FILES = ("SKILL.md", "references/settings.md", "references/app.md")
 
 def publish():
     version, channel = release(json.loads((ROOT / "version.json").read_text(encoding="utf-8")))
-    heading = f"# AntiGem {version['version_name']} ({channel}, build {version['version_code']})"
+    heading = f"# PRIYO CODEX {version['version_name']} ({channel}, build {version['version_code']})"
     # Read only the three public guide files. Never copy the rest of the build directory.
     pages = {name: (ASSETS / name).read_bytes() for name in FILES}
     if (heading.encode() not in pages["SKILL.md"].splitlines()
@@ -34,9 +34,9 @@ def publish():
 def write_index(guide):
     # A release updates just one channel. Keep the others listed at their actual built versions.
     lines = [
-        "# AntiGem Android app guide",
+        "# PRIYO CODEX Android app guide",
         "",
-        "These are the Markdown files bundled with AntiGem’s `/antigem` command. "
+        "These are the Markdown files bundled with PRIYO CODEX’s `/antigem` command. "
         "Choose the channel and version that match your app. Use stable by default when available. "
         "Beta and alpha builds may have different controls and menu paths.",
         "",
@@ -47,15 +47,15 @@ def write_index(guide):
         skill = guide / name / "SKILL.md"
         if not skill.exists():
             continue
-        title = re.search(r"^# AntiGem (.+)$", skill.read_text(encoding="utf-8"), re.MULTILINE)
+        title = re.search(r"^# PRIYO CODEX (.+)$", skill.read_text(encoding="utf-8"), re.MULTILINE)
         if not title:
-            raise ValueError(f"Missing AntiGem version in {skill}")
+            raise ValueError(f"Missing PRIYO CODEX version in {skill}")
         lines += [
             f"## {name.capitalize()} · {title[1]}",
             "",
             f"- [Settings and exact menu paths]({name}/references/settings.md) — "
             "search for a label or keyword and read the heading above it for the full path.",
-            f"- [How to use AntiGem]({name}/references/app.md) — "
+            f"- [How to use PRIYO CODEX]({name}/references/app.md) — "
             "chat controls, agents, shortcuts, slash commands and troubleshooting.",
             f"- [Instructions for AI assistants]({name}/SKILL.md) — "
             "how to answer questions using this build’s guide.",

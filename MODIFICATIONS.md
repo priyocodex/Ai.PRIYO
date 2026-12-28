@@ -2,71 +2,54 @@
 
 Pushed directly to `priyocodex/Ai.PRIYO` (`main`). No builds, tests, or workflows were run.
 
-## Source archive
+## Attribution & license (preserved)
 
-- Root folder of `priyocodex/Ai.PRIYO` contained `antigem-main.zip` (not `antigem-priyo-branding.zip`); the user confirmed to use it.
-- Extracted `antigem-main.zip` into the repository root, overwriting matching files and deleting nothing (`antigem-main.zip` itself was kept).
+- `LICENSE` is **byte-for-byte unchanged** (GPL-3.0). All original copyright and license notices/headers (including `Copyright (C) 2026 Santosh Kurmi` in `README.md` and third-party license files) are preserved.
+- Added the required notice to `README.md` (header + License section), `app/src/main/res/values/strings.xml` (`license_attribution`), `app/src/main/java/ai/antigem/ui/settings/system/AboutHelp.kt` (About screen) and `docs/index.html`:
+  `এটি AntiGem-এর একটি পরিবর্তিত সংস্করণ, GPL-3.0 লাইসেন্সে।`
+- `docs/index.html` license line corrected from Apache-2.0 to the above GPL-3.0 notice to match `LICENSE`.
 
-## Application identity
+## Links (developer links removed / replaced)
 
-1. `buildSrc/src/main/kotlin/ai/antigem/build/ReleaseConfig.kt`
-   - `STABLE_APP_ID`: `"ai.antigem"` → `"ai.priyo"` (default stable and x86_64 debug application ID).
-   - `appName(buildType)`: all variants now return `"PRIYO CODEX"` (all uppercase) unless overridden by `-PappName`. Gradle generates `app_name` from this value in `app/build.gradle.kts` (`variant.resValues.put(..., ResValue(label, null))`); no XML `app_name` string was added.
-   - Note: `ai.priyo` is 8 bytes while `ReleaseConfig.appId()` (line 38) and `TermuxRelocation` require 10 bytes (`com.termux`) for byte-for-byte relocation of Termux binaries. The user chose to keep `ai.priyo` anyway; a 10-byte ID or a revised relocation strategy is needed before builds/Termux setup can succeed.
+Replacement targets:
+- Telegram: `https://t.me/PRIYO_CODEX`
+- GitHub: `https://github.com/priyocodex/Ai.PRIYO`
+- Releases: `https://github.com/priyocodex/Ai.PRIYO/releases`
 
-2. `app/src/main/res/values/strings.xml`
-   - All 4 `"AntiGem"` occurrences → `"PRIYO CODEX"` (`accessibility_service_name`, `shortcut_script_label`, `controls_scripts_label`, accessibility description).
+Removed completely: Discord (`discord.gg/pJvvTDTc6G`), WhatsApp (`chat.whatsapp.com/...`), Donate (`buymemomo.com/antigem`), developer website (`antigem.github.io`, `santoshkurmi.github.io`), analytics (`antigem-analytics.xantosh121.workers.dev`), developer PC/marketplace/languages/plugin links.
 
-## Bootstrap URL / SHA-256
+- `README.md`: header badges/nav, related projects table, contributing, privacy and support sections rewritten; Discord/WhatsApp/Donate/analytics/star-history removed; icon now points to `app/src/main/res/mipmap-xxxhdpi/ic_launcher.png`.
+- `.github/FUNDING.yml`: emptied (sponsor badge removed).
+- `.github/ISSUE_TEMPLATE/*` (7 files), `CONTRIBUTING.md`, `ISSUE_GUIDE.md`, `SECURITY.md`, `docs/index.html`, `scripts/changelog_history.py`: all developer links → user links; Discord/WhatsApp contact rows removed.
+- `app/src/main/res/values/strings.xml`: `discord_invite_url` → `telegram_url` = Telegram; `AboutHelp.kt`, `CrashActivity.kt` use it; `en.json`: `Join Discord` → `Join Telegram`, `Discord Community` → `Telegram Community`, `settings.dialog.donate*` → Telegram labels.
+- `app/src/main/java/ai/antigem/ui/donate/Donate.kt`: `enabled = false`, `links = emptyList()`, `CONTRIBUTORS_URL` → Telegram (no Donate row, page or ask in any build).
+- `app/src/main/java/ai/antigem/data/analytics/AndroidAnalytics.kt`: developer analytics `ORIGIN` removed (`""`), `SOURCE` → user repo.
+- `app/src/main/java/ai/antigem/data/updater/PublishedUpdates.kt` (+ test): feed, tag API and APK URL now use `priyocodex/Ai.PRIYO`, asset prefix `PRIYO-CODEX-v<version>`; `published.json` asset keys normalized accordingly.
+- `.github/workflows/website.yml`: disabled (`if: false`) and developer website repo reference removed.
+- `.github/workflows/release.yml`: user-facing text and mapping artifact prefixes → PRIYO CODEX.
 
-3. `app/src/main/java/ai/antigem/data/local/TermuxBootstrap.kt`
-   - Replaced dynamic `termux/termux-packages` API/release-page lookup with a pinned mirror: `RELEASES = "https://github.com/FRAF39/FRAF1/releases"`, `TAG = "bootstrap-2026.12.27-r1+apt.android-7"`, `RELEASE_PAGE` = the tagged release page.
-   - Download URL: `https://github.com/FRAF39/FRAF1/releases/download/bootstrap-2026.12.27-r1%2Bapt.android-7/bootstrap-$arch.zip`.
-   - Pinned sizes and SHA-256 digests from the release assets:
-     - `aarch64`: 36,723,296 / `92cdf1e22687cf116b5d8faac6748c47afc3ebd29ec3d7e8c7502a107aa46554`
-     - `arm`: 32,461,534 / `ff0d69ffd58ac7eed6ba57cbe2fe1a4bb3183aa2019c00a92b18503f625e030c`
-     - `i686`: 35,298,428 / `d106c780bac158871b8512b0042fc4cf1f022cbc80479a586750fdbff050eaf3`
-     - `x86_64`: 36,201,455 / `ac001acaf9d684b9d1a2af9b579968a4e71ce1de78a01d7dd604648f18dab199`
-   - `latest(client, arch)` → `forArch(arch)`.
-   - These archives are an unchanged mirror of upstream Termux bootstraps built for `com.termux`, not `ai.priyo`-specific; package adaptation is done by `TermuxRelocation`.
+## Application identity, branding & icons
 
-4. `app/src/main/java/ai/antigem/data/local/LocalEnvironmentManager.kt`
-   - `TermuxBootstrap.latest(httpClient, arch)` → `TermuxBootstrap.forArch(arch)`; setup log now points at `TermuxBootstrap.RELEASE_PAGE`.
+1. `buildSrc/src/main/kotlin/ai/antigem/build/ReleaseConfig.kt`: `STABLE_APP_ID = "ai.priyo"`; `appName()` → `"PRIYO CODEX"` (all uppercase, all variants).
+   - Note: `ai.priyo` is 8 bytes while `ReleaseConfig.appId()` (line 38) and `TermuxRelocation` require 10 bytes (`com.termux`) for byte-for-byte Termux path relocation. The user chose to keep `ai.priyo`; a 10-byte ID is needed before builds/Termux setup succeed.
+2. `app/src/main/assets/i18n/en.json`: ~397 user-facing display strings with `AntiGem` → `PRIYO CODEX`; `Call me Santosh` → `Call me PRIYO`; share text → user GitHub URL; lowercase functional paths/config keys (`.antigem/run.json`, `/opt/antigem/...`, `window.AntiGem` mini-app SDK) left intact.
+3. ~410 source/resource/doc files: standalone display occurrences of `AntiGem` → `PRIYO CODEX` (comments, UI strings, `app-guide/`, `user_docs/`, `published.json`, `AGENTS.md`, `docs/index.html`). Kotlin/Java class names, `package ai.antigem.*`, Android `namespace`, resource identifiers (`Theme.PRIYO_CODEX`, `window.AntiGem` SDK API, `CpuLock("AntiGem:...")`, `X-PRIYO-CODEX-Key`) preserved as valid identifiers.
+4. Launcher icons & splash from the user's attached 640×640 logo (white `P` + cyan square on navy `#030F27`):
+   - `mipmap-{mdpi,hdpi,xhdpi,xxhdpi,xxxhdpi}/ic_launcher.png` & `ic_launcher_round.png` (48/72/96/144/192 px).
+   - `drawable-xxxhdpi/ic_launcher_mark.png`, `drawable-xxxhdpi/splash_wordmark_priyo.png` (new).
+   - `drawable/ic_launcher_background.xml`, `drawable/ic_launcher_foreground.xml`, `drawable/splash_wordmark.xml`, `values/splash_colors.xml`, `values/themes.xml` updated.
+5. `app/src/main/java/ai/antigem/data/local/TermuxBootstrap.kt`: pinned mirror `FRAF39/FRAF1` tag `bootstrap-2026.12.27-r1+apt.android-7`, `RELEASE_PAGE`, `forArch(arch)` and SHA-256/size for aarch64, arm, i686, x86_64; `LocalEnvironmentManager.kt` and `LinuxSetup.kt` updated to call it.
+6. Termux path/package assumptions (`ai.antigem` → `ai.priyo`) in `app/src/main/assets/bin/*`, `scripts/*.sh`, `LocalServerManager.kt`, `AndroidAnalytics.kt`, `LocalTerminalManager.kt`, `VScreen.kt`, `user_docs/*`, `scripts/eta-ui-probe/measure.py`.
 
-5. `app/src/main/java/ai/antigem/ui/onboarding/LinuxSetup.kt`
-   - Release link now opens `TermuxBootstrap.RELEASE_PAGE` instead of `TermuxBootstrap.RELEASES`.
+### Deliberately kept (functional upstream / historical)
+- `LICENSE`, all license/copyright notices, `CHANGELOG.md`, `docs/telemetry/*`, `docs/eta_ui_guide/*`, `docs/multiplatform_guide/*`, test fixtures and historical logs.
+- Kotlin namespace `ai.antigem`, source folders, manifest class names, `proguard-rules.pro`, `TermuxRelocation.RELEASE_PACKAGE` (for old backup recognition), mini-app SDK `window.AntiGem` API, migration keys for upstream plugin/pet repos, companion Termux:X11/Termux:API repo references.
+- Binary asset download URLs (netcap, render bundle, X11/API forks) now point to `priyocodex/Ai.PRIYO` releases per the user's instruction; those assets must be uploaded there when used.
 
-## Termux path / package assumptions (`ai.antigem` → `ai.priyo`)
+## Merge policy for future developer updates
 
-6. `app/src/main/assets/bin/{backup_projects,git_clone,restore_projects}` and `scripts/{backup_bootstrap,backup_chats,backup_projects,git_clone,restore_chats,restore_projects}.sh`, `scripts/x86_64-glibc/build.sh`
-   - Shebang, `PREFIX`/`HOME` fallbacks and comments: `/data/data/ai.antigem` → `/data/data/ai.priyo`.
-
-7. `app/src/main/java/ai/antigem/data/local/LocalServerManager.kt`
-   - Bundled-script path rewrite now uses `ai.priyo` as the authored package (still rewrites to the actual `context.packageName` for debug/other installs).
-
-8. `app/src/main/java/ai/antigem/data/analytics/AndroidAnalytics.kt`
-   - Official-package check `packageName != "ai.antigem"` → `"ai.priyo"`.
-
-9. `app/src/main/java/ai/antigem/data/local/LocalTerminalManager.kt`
-   - Extra PATH package list: `"ai.antigem"` → `"ai.priyo"`.
-
-10. `app/src/main/java/ai/antigem/data/vscreen/VScreen.kt`
-    - `isOwnPackage`: `"ai.antigem"` prefix → `"ai.priyo"`.
-
-11. `scripts/eta-ui-probe/measure.py`, `user_docs/05-terminal-and-shell.md`, `user_docs/15-faq-and-glossary.md`, `user_docs/16-reverse-engineering-rea.md`
-    - Package/path references and user-facing copy updated to `ai.priyo` / `PRIYO CODEX`.
-
-Deliberately left unchanged: the Kotlin namespace `ai.antigem`, source folders, manifest class names, Gradle `namespace` declarations, `proguard-rules.pro`, `TermuxRelocation.RELEASE_PACKAGE` (kept for recognizing old stable/backups per `docs/change-package-name-and-icon.md`), unit-test fixtures and historical docs/logs; companion Termux:X11/Termux:API APKs still declare `sharedUserId="ai.antigem"` and would need rebuilding for `ai.priyo`.
-
-## Launcher icons & splash — from the user's attached 640×640 logo
-
-White `P` + cyan square on deep navy `#030F27`.
-
-12. `app/src/main/res/mipmap-{mdpi,hdpi,xhdpi,xxhdpi,xxxhdpi}/ic_launcher.png` and `ic_launcher_round.png`
-    - Regenerated at 48/72/96/144/192 px (round version = circular crop with transparent corners).
-
-13. Added `app/src/main/res/drawable-xxxhdpi/ic_launcher_mark.png` (432×432 transparent foreground mark) and `app/src/main/res/drawable-xxxhdpi/splash_wordmark_priyo.png` (800×320 wordmark).
-
-14. `app/src/main/res/drawable/ic_launcher_background.xml` → solid `#FF030F27`; `ic_launcher_foreground.xml` → `<bitmap>` referencing `@drawable/ic_launcher_mark` (keeps `mipmap-anydpi-v26/ic_launcher*.xml` adaptive icons working on Android 8+).
-
-15. `app/src/main/res/drawable/splash_wordmark.xml` → `<bitmap>` referencing `@drawable/splash_wordmark_priyo`; `app/src/main/res/values/splash_colors.xml` → `splash_bg = #FF030F27`; `app/src/main/res/values/themes.xml` → `windowSplashScreenAnimatedIcon = @drawable/ic_launcher_foreground`.
+When the user supplies an upstream/developer update:
+1. Merge it into this repository **without overwriting** this branding layer: `PRIYO CODEX` name, `ai.priyo` package ID, Telegram/GitHub/Releases links, removed Donate/Discord/WhatsApp/analytics, GPL-3.0 attribution + original copyright notices, and the PRIYO CODEX logo.
+2. Re-apply any lost branding/link/file after the merge.
+3. Provide a file-by-file list of what the merge changed.
+4. **Never run GitHub Actions workflows or builds/tests without explicit permission.**
