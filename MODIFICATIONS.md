@@ -46,6 +46,19 @@ Removed completely: Discord (`discord.gg/pJvvTDTc6G`), WhatsApp (`chat.whatsapp.
 - Kotlin namespace `ai.antigem`, source folders, manifest class names, `proguard-rules.pro`, `TermuxRelocation.RELEASE_PACKAGE` (for old backup recognition), mini-app SDK `window.AntiGem` API, migration keys for upstream plugin/pet repos, companion Termux:X11/Termux:API repo references.
 - Binary asset download URLs (netcap, render bundle, X11/API forks) now point to `priyocodex/Ai.PRIYO` releases per the user's instruction; those assets must be uploaded there when used.
 
+## Upstream developer update (3.0.0-beta.9) merged — 2026-12-29
+
+- Merged `antigem-main (2).zip` (developer's update: beta `3.0.0-beta.9`, code 180, plus chat tables, pet Talk-to-Jarvis, Codex MCP settings/timeouts, REA fixes, etc.) using a 3-way merge against the previous `antigem-main.zip`.
+- Re-applied the full PRIYO CODEX branding layer: `PRIYO CODEX` name, `ai.priyo`, Telegram/GitHub/Releases links, removed Donate/Discord/WhatsApp/analytics, GPL-3.0 attribution + original copyright notices, PRIYO CODEX logo/splash, pinned bootstrap mirror.
+- Fixed build issues exposed by the release workflow:
+  - `termux-terminal-emulator-build/build.gradle.kts`: added `androidx.annotation:annotation:1.9.1`.
+  - `app/src/main/res/values/themes.xml`, `miniapp_theme.xml`: valid `Theme.PRIYO_CODEX` / `Widget.PRIYO_CODEX` resource names.
+  - `termux-terminal-emulator` submodule pinned to `bf10c726` (API-compatible `TerminalSession`/`TerminalSessionClient`); `LocalTerminalManager.kt` updated `onPasteTextFromClipboard` to nullable parameter.
+  - `ReleaseConfig.kt`: accepts 8- or 10-byte package IDs (user chose to keep `ai.priyo`).
+  - `app/build.gradle.kts`, `scripts/build_all_apks.sh`, `scripts/publish_updates.py`, `scripts/test_publish_updates.py`, `published.json`: `PRIYO-CODEX-v<version>` APK asset naming.
+  - `RELEASE_KEYSTORE_BASE64` GitHub Actions secret generated and configured (keystore copy: `/data/user/0/ai.pskcodx/files/home/priyo-codex-release.jks`).
+- `version.json` set to stable `0.0.1` (`version_code: 181`). `.github/workflows/release.yml` succeeded (run `52435427729`), publishing release [`v0.0.1`](https://github.com/priyocodex/Ai.PRIYO/releases/tag/v0.0.1) with 3 APKs and 3 R8 mapping zips; existing releases untouched.
+
 ## Merge policy for future developer updates
 
 When the user supplies an upstream/developer update:
