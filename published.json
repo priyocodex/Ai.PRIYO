@@ -46,15 +46,15 @@
   "is_critical": false,
   "published_at": "2026-12-16T17:27:12Z",
   "assets": {
-    "PRIYO CODEX-v2.0.9.apk": {
+    "PRIYO-CODEX-v2.0.9.apk": {
       "size": 22787722,
       "sha256": "5656a868ad3bf94845b270bd1fa51ee5bb75421b4fda309fedfcb8f4bf71654d"
     },
-    "PRIYO CODEX-v2.0.9-chroot.apk": {
+    "PRIYO-CODEX-v2.0.9-chroot.apk": {
       "size": 27284846,
       "sha256": "b98e9b67165a79f581188a5f15a06cbedb88a9b2c3b30fb95032a118d418d35b"
     },
-    "PRIYO CODEX-v2.0.9-x86_64.apk": {
+    "PRIYO-CODEX-v2.0.9-x86_64.apk": {
       "size": 28738218,
       "sha256": "9a926f36d3962f1e511980918cadf39b352a9c2723986b4315292e99060904d7"
     }
@@ -77,15 +77,15 @@
     ],
     "published_at": "2026-12-28T13:59:29Z",
     "assets": {
-      "PRIYO CODEX-v3.0.0-beta.9.apk": {
+      "PRIYO-CODEX-v3.0.0-beta.9.apk": {
         "size": 26589907,
         "sha256": "0a6be24059f4957ad3c7313344be31af528b1b8e5de73840e4f5511cec0b09f9"
       },
-      "PRIYO CODEX-v3.0.0-beta.9-chroot.apk": {
+      "PRIYO-CODEX-v3.0.0-beta.9-chroot.apk": {
         "size": 32802715,
         "sha256": "69d7817630f2288fb586ca2e1ebd161a3af5928cfca32efc4ff0f8b64ae8620b"
       },
-      "PRIYO CODEX-v3.0.0-beta.9-x86_64.apk": {
+      "PRIYO-CODEX-v3.0.0-beta.9-x86_64.apk": {
         "size": 34812235,
         "sha256": "120583a40c527f781069f0b7ae766ca4ea0b9aaf9c83c21ecf95f1d7110d82a0"
       }
@@ -99,15 +99,15 @@
     ],
     "published_at": "2026-12-17T17:08:45Z",
     "assets": {
-      "PRIYO CODEX-v3.0.0-alpha.2.apk": {
+      "PRIYO-CODEX-v3.0.0-alpha.2.apk": {
         "size": 23778954,
         "sha256": "affc1e92243a5fab064ac7b5e83b85fdd285fad3975c69d35761c602eeb1ac92"
       },
-      "PRIYO CODEX-v3.0.0-alpha.2-chroot.apk": {
+      "PRIYO-CODEX-v3.0.0-alpha.2-chroot.apk": {
         "size": 28276254,
         "sha256": "9899b8021f9c8966e98ee1bdae92cc72beed75a34bc99bbc77c3d2d66f8ee83f"
       },
-      "PRIYO CODEX-v3.0.0-alpha.2-x86_64.apk": {
+      "PRIYO-CODEX-v3.0.0-alpha.2-x86_64.apk": {
         "size": 29728658,
         "sha256": "1b20f79d5ab3d088e0c0a64905129020545257d316abcb1b56eafca8e86a9dfb"
       }
