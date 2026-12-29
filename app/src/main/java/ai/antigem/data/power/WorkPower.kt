@@ -20,7 +20,7 @@ import kotlinx.coroutines.flow.asStateFlow
 internal object WorkPower {
     private lateinit var app: Context
     private val policy = WorkPowerPolicy()
-    private val manual = CpuLock("AntiGem:manual")
+    private val manual = CpuLock("PRIYO CODEX:manual")
     private val automatic = CpuLock("PRIYO CODEX:work")
     private val wifi = WifiPerformanceLock("PRIYO CODEX:work-wifi")
     private val handler = Handler(Looper.getMainLooper())

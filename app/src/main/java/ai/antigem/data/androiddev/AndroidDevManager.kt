@@ -186,7 +186,7 @@ object AndroidDevManager {
     @Volatile private var job: Job? = null
     @Volatile private var runInstall: ChrootInstall? = null
     @Volatile private var stopJob: Job? = null
-    private val wakeLock = ai.antigem.data.power.CpuLock("AntiGem:android-dev-setup")
+    private val wakeLock = ai.antigem.data.power.CpuLock("PRIYO CODEX:android-dev-setup")
 
     private val http by lazy {
         OkHttpClient.Builder().connectTimeout(20, TimeUnit.SECONDS).readTimeout(60, TimeUnit.SECONDS).build()

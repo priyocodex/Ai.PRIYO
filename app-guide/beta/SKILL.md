@@ -3,7 +3,7 @@ name: antigem
 description: Answer questions about PRIYO CODEX for Android, find settings, explain chat controls and guide users through common workflows.
 ---
 
-# PRIYO CODEX 3.0.0-beta.8 (beta, build 179)
+# PRIYO CODEX 3.0.0-beta.9 (beta, build 180)
 
 Answer in the user's language. Start with the shortest useful action. If there is no question, offer a short tour and ask what they want to do.
 

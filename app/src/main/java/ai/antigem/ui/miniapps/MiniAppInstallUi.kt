@@ -135,7 +135,7 @@ object MiniAppPackages {
         return p
     }
 
-    /** Where signed packages go: ~/mini-apps-dist (the agent and the file explorer see it). Key backups go to Download/AntiGem. */
+    /** Where signed packages go: ~/mini-apps-dist (the agent and the file explorer see it). Key backups go to Download/PRIYO CODEX. */
     fun distDir(context: Context) = File(MiniApps.home(context), "mini-apps-dist").also { it.mkdirs() }
 
     fun share(context: Context, file: File, mime: String) {

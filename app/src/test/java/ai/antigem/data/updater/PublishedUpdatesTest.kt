@@ -12,7 +12,7 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class PublishedUpdatesTest {
-    private val feedUrl = "https://raw.githubusercontent.com/antigem/antigem/main/published.json"
+    private val feedUrl = "https://raw.githubusercontent.com/priyocodex/Ai.PRIYO/main/published.json"
     private val digest = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
     private val requests = mutableListOf<String>()
 
@@ -40,7 +40,7 @@ class PublishedUpdatesTest {
             requests += url
             val (code, body) = when (url) {
                 feedUrl -> status to content
-                "https://api.github.com/repos/antigem/antigem/releases/tags/v0.9.0" ->
+                "https://api.github.com/repos/priyocodex/Ai.PRIYO/releases/tags/v0.9.0" ->
                     200 to checkNotNull(sameTag) { "Unexpected same-tag request" }
                 else -> error("Unexpected URL: $url")
             }

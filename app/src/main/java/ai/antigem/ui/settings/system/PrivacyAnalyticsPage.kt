@@ -91,7 +91,7 @@ internal fun PrivacyAnalyticsPage() {
     if (confirmShare) AlertDialog(
         onDismissRequest = { confirmShare = false },
         title = { Text(t.share) },
-        text = { Text(if (manager.localOnly) t.preview else listOf(t.purpose, t.checkIn, t.excluded).joinToString("\n\n")) },
+        text = { SettingsDialogText(if (manager.localOnly) t.preview else listOf(t.purpose, t.checkIn, t.excluded).joinToString("\n\n")) },
         confirmButton = { TextButton(onClick = {
             confirmShare = false
             manager.choose(true)
@@ -101,7 +101,7 @@ internal fun PrivacyAnalyticsPage() {
     if (confirmDelete) AlertDialog(
         onDismissRequest = { confirmDelete = false },
         title = { Text(t.erase) },
-        text = { Text(if (manager.localOnly) t.previewConfirm else t.confirm) },
+        text = { SettingsDialogText(if (manager.localOnly) t.previewConfirm else t.confirm) },
         confirmButton = { TextButton(onClick = {
             confirmDelete = false
             manager.forget()

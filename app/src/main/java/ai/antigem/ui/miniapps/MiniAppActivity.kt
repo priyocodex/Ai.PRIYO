@@ -99,7 +99,7 @@ sealed class NativeDialog {
 
 /**
  * A mini app on screen. The root page ([MiniAppActivity]) is its own task (own Recents card, icon and color);
- * pages opened with AntiGem.nav.push are [MiniAppPageActivity] in the same task, so back/swipe and the
+ * pages opened with PRIYO CODEX.nav.push are [MiniAppPageActivity] in the same task, so back/swipe and the
  * slide transitions are the system's.
  */
 open class MiniAppActivity : SafeComponentActivity(), MiniAppHost {
@@ -665,7 +665,7 @@ open class MiniAppActivity : SafeComponentActivity(), MiniAppHost {
     }
 }
 
-/** A page opened with AntiGem.nav.push: same task as the root, slides in and out. */
+/** A page opened with PRIYO CODEX.nav.push: same task as the root, slides in and out. */
 class MiniAppPageActivity : MiniAppActivity() {
     override val isPushed = true
 }

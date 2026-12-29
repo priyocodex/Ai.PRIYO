@@ -38,7 +38,7 @@ import java.util.UUID
 class JarvisService : Service() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private var job: Job? = null
-    private val wakeLock = ai.antigem.data.power.CpuLock("AntiGem:jarvis")
+    private val wakeLock = ai.antigem.data.power.CpuLock("PRIYO CODEX:jarvis")
     private var session: MediaSession? = null
     private var clicks = 0
     private var clickJob: Job? = null
@@ -91,6 +91,11 @@ class JarvisService : Service() {
         }
         when (intent?.action) {
             ACTION_TALK -> {
+                // Only a new one-shot start carries a request. Leave an existing hands-free service alone.
+                if (request != null && !JarvisLauncher.acceptServiceTalk(this)) {
+                    stopSelfResult(startId)
+                    return START_NOT_STICKY
+                }
                 if (JarvisController.isAttached) JarvisController.onMicPressed()
                 return START_STICKY
             }
