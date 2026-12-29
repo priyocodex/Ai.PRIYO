@@ -3,7 +3,7 @@
     <color name="miniapp_window_bg">#FFFBFE</color>
     <!-- Mini apps draw their own splash (icon + name in the app's color): no PRIYO CODEX logo, plain window -->
     <style name="Theme.PRIYO_CODEX.MiniApp" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:popupMenuStyle">@style/Widget.PRIYO CODEX.PopupMenu</item>
+        <item name="android:popupMenuStyle">@style/Widget.PRIYO_CODEX.PopupMenu</item>
         <item name="android:windowBackground">@color/miniapp_window_bg</item>
         <item name="android:windowSplashScreenBackground">@color/miniapp_window_bg</item>
         <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
